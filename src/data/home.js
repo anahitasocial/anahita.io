@@ -34,6 +34,20 @@ export const features = [
   { icon: 'explore', title: 'Recommendations', text: 'Who to follow, worked out from the graph, each with its reason.' },
   { icon: 'notifications', title: 'Notifications', text: 'Grouped, answered in place, and never emailed.' },
   {
+    icon: 'travel_explore',
+    title: 'Explore',
+    text: 'What there is on a server, open to anyone deciding whether to join: only those who chose to be found, newest first, never ranked.',
+    wide: true,
+    chips: [
+      'People',
+      'Groups',
+      'Events',
+      'Channels',
+      'Hashtags',
+      'Locations',
+    ],
+  },
+  {
     icon: 'fingerprint',
     title: 'Authentication',
     text: 'Your own identity provider, for Anahita’s apps and anybody else’s.',
@@ -47,8 +61,8 @@ export const features = [
       'OTP by email',
     ],
   },
-  { icon: 'flag', title: 'Moderation', text: 'Reports gathered into cases, with your own reasons and rules. Refuse a whole server, or one account on the fediverse or Bluesky.' },
-  { icon: 'download', title: 'Your data', text: 'Download a complete copy of your data at any time. Move between Mastodon and Anahita instances with your social graph: your followers, and who you follow, block and mute.' },
+  { icon: 'flag', title: 'Moderation', text: 'Reports gathered into cases, with your own reasons and rules. Refuse a whole server, or one account on the fediverse or Bluesky.', wide: true },
+  { icon: 'download', title: 'Your data', text: 'Download a complete copy of your data at any time. Move between Mastodon and Anahita instances with your social graph: your followers, and who you follow, block and mute.', wide: true },
 ];
 
 // "Built on a graph": what the graph does for each part of Anahita, from

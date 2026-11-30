@@ -47,6 +47,7 @@ import TuneOutlined from '@mui/icons-material/TuneOutlined';
 import VideocamOutlined from '@mui/icons-material/VideocamOutlined';
 import VisibilityOutlined from '@mui/icons-material/VisibilityOutlined';
 import VolunteerActivismOutlined from '@mui/icons-material/VolunteerActivismOutlined';
+import TravelExploreOutlined from '@mui/icons-material/TravelExploreOutlined';
 import WebOutlined from '@mui/icons-material/WebOutlined';
 
 // The icons the site's words name in src/data/, so the data stays plain.
@@ -65,6 +66,8 @@ const icons = {
   download: DownloadOutlined,
   event: EventOutlined,
   explore: ExploreOutlined,
+  // Explore, as the web app's menu draws it.
+  travel_explore: TravelExploreOutlined,
   favorite: FavoriteBorderOutlined,
   feed: DynamicFeedOutlined,
   fingerprint: FingerprintOutlined,
