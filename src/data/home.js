@@ -39,6 +39,7 @@ export const features = [
     text: 'What there is on a server, open to anyone deciding whether to join: only those who chose to be found, newest first, never ranked.',
     wide: true,
     chips: [
+      'Posts',
       'People',
       'Groups',
       'Events',

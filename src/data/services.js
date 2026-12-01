@@ -129,7 +129,7 @@ export const groups = [
           ['Nothing hidden in the file', 'every file shown is encoded afresh, and the original is deleted.'],
           ['GIFs as loops', 'animated GIFs become silent looping videos, a fraction of the size.'],
           ['Sounds', 'MP3, M4A, Ogg, Opus, WAV or FLAC, up to an hour, posted as a sound with its cover; or recorded in the page, where the instance allows it. Brought to an even loudness, with a cover chosen as it is posted, or the author’s photo.'],
-          ['Sounds elsewhere', 'Mastodon plays the sound itself, its cover beside it; Bluesky, which takes no sound, shows a listening card that leads to it.'],
+          ['Sounds elsewhere', 'Mastodon plays the sound itself, its cover beside it; Bluesky, which takes no sound, plays it as a video, its cover still.'],
           ['Videos from elsewhere', 'a video from Bluesky or the fediverse is copied here the first time it is played, and plays from this instance.'],
           ['Checked on every play', 'each play checks again that the viewer may see the post.'],
         ],
@@ -261,6 +261,7 @@ export const groups = [
           ['Password never kept', 'the app password is traded once for a token, which is kept encrypted.'],
           ['Refused by DID', 'a Bluesky account the instance refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
           ['Bring your follows', 'follow here the people you already follow on Bluesky.'],
+          ['Videos as videos', 'videos and sounds up to ten minutes go as Bluesky’s own videos, through its video service.'],
         ],
       },
       {
@@ -375,6 +376,7 @@ export const groups = [
           ['Public only', 'a page is described only if its post and profile are public.'],
           ['Handles on your domain', 'the fediverse finds @name@your-domain at the main address.'],
           ['Search engines', 'each profile chooses whether search engines may index it and its posts; nothing is hidden.'],
+          ['RSS feeds', 'a profile’s, a hashtag’s, a location’s and a shared feed’s newest public posts, at their address and .rss; nothing counted.'],
         ],
       },
       {
