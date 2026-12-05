@@ -6,7 +6,7 @@ export const waysIn = [
   {
     icon: 'install',
     title: 'Setting up',
-    text: 'The pages to read, in order, to put an Anahita instance on the web: run it on your own machine, then live.',
+    text: 'The pages to read, in order, to put an Anahita server on the web: run it on your own machine, then live.',
     slug: 'setting-up',
   },
   {
@@ -29,7 +29,7 @@ export const waysIn = [
   },
 ];
 
-// Anahita Recipes: a site ready to run, for each purpose, each a folder in
+// Anahita Recipes: a server ready to run, for each purpose, each a folder in
 // anahita-recipes. A recipe not written yet has no href, and its card waits.
 const recipesRepo = 'https://github.com/anahitasocial/anahita-recipes/tree/main';
 
@@ -85,7 +85,7 @@ export const recipes = [
   {
     icon: 'move',
     title: 'PHP migration',
-    text: 'Migrate your Anahita PHP site to Anahita\'s microservices, and relaunch it as a Classique site.',
+    text: 'Migrate your Anahita PHP site to Anahita\'s microservices, and relaunch it as a Classique server.',
     href: `${recipesRepo}/php-migration`,
   },
 ];
@@ -146,6 +146,7 @@ export const groupIcons = {
   'AI agents': 'smart_toy',
   Concepts: 'account_tree',
   'Run a site': 'settings',
+  'Run a server': 'settings',
   People: 'person',
   Posts: 'article',
   'Fediverse and Bluesky': 'public',

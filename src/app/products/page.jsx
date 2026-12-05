@@ -94,7 +94,7 @@ export default function Products() {
         small
         overline="Coming soon"
         title="Anahita AI"
-        subtitle="Help from a language model each instance chooses, and can run itself: alt-text drafts first, then translation, thread summaries and search by meaning."
+        subtitle="Help from a language model each server chooses, and can run itself: alt-text drafts first, then translation, thread summaries and search by meaning."
       >
         <Button component={Link} href="/ai/" variant="outlined">
           Anahita AI

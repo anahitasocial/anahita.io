@@ -4,7 +4,7 @@
 export const server = {
   name: 'Anahita Services',
   repo: 'anahita-services',
-  text: 'The server: what you run, on your own machines or in your cloud. It holds everyone’s profiles and posts, keeps them safe, and speaks to the fediverse and Bluesky.',
+  text: 'The server: what you run, on your own machines or in your cloud. It holds everyone’s profiles and posts, keeps them safe, and speaks to other servers, on the fediverse and Bluesky.',
   facts: [
     'A collection of small services written in Go, each doing one thing, behind one gateway',
     'One open API, described in OpenAPI 3.1 made from the code',

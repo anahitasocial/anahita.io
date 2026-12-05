@@ -7,7 +7,7 @@ Anahita is made for schools, newsrooms, libraries, research groups and non-profi
 ## Docs
 
 - [Docs](https://www.anahita.io/docs/): where every part of the documentation lives
-- [Anahita Services docs](https://www.anahita.io/docs/services/): running an instance, the concepts (the graph, how things are found), federation, and building on it
+- [Anahita Services docs](https://www.anahita.io/docs/services/): running a server, the concepts (the graph, how things are found), federation, and building on it
 - [Why Anahita](https://www.anahita.io/docs/services/why-anahita/): the design principles
 - [Anahita Web docs](https://www.anahita.io/docs/web/): getting started, configuration, architecture, customising, deploying
 - [MCP server](https://www.anahita.io/docs/services/ai-agents/): anahita-mcp, these docs and the API reference for AI agents, run on your computer with `npx -y anahita-mcp`, or hosted at https://mcp.anahita.io/mcp

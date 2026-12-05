@@ -13,16 +13,16 @@ import Section from '../../components/Section';
 import { founder, instances, tellUs } from '../../data/instances';
 
 export const metadata = {
-  title: 'Instances',
-  description: 'The instances of Anahita Services in the fediverse: banu.io, the first, and those that follow.',
+  title: 'Servers',
+  description: 'The servers of Anahita Services in the fediverse: banu.io, the first, and those that follow.',
 };
 
 export default function Instances() {
   return (
     <>
       <PageHeader
-        title="Instances"
-        subtitle="Anahita Services was released on 27 October 2026, and banu.io is its first instance in the fediverse."
+        title="Servers"
+        subtitle="Anahita Services was released on 27 October 2026, and banu.io is its first server in the fediverse."
       />
 
       <Section small>
@@ -59,9 +59,9 @@ export default function Instances() {
 
       <Section small title="Running one?">
         <Typography variant="body1" color="text.secondary" sx={{ maxWidth: 680 }}>
-          If you have launched an Anahita instance, let us know, with a short form on GitHub or by
+          If you have launched an Anahita server, let us know, with a short form on GitHub or by
           following <MuiLink href={founder} underline="always">@rastin@banu.io</MuiLink> from your
-          instance. We look at each one, and add those we would point people to. To start one,{' '}
+          server. We look at each one, and add those we would point people to. To start one,{' '}
           <MuiLink component={Link} href="/docs/services/getting-started/" underline="always">Getting started</MuiLink>{' '}
           says how.
         </Typography>

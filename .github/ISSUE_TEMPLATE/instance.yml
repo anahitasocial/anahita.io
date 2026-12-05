@@ -1,11 +1,11 @@
-name: An Anahita instance
-description: Tell us of an instance of Anahita Services you run, for the Instances page on www.anahita.io.
-title: "Instance: "
+name: An Anahita server
+description: Tell us of a server of Anahita Services you run, for the Servers page on www.anahita.io.
+title: "Server: "
 labels: [instance]
 body:
   - type: markdown
     attributes:
-      value: Thank you for running Anahita. What you write here is public. We look at each instance, and those we add go on www.anahita.io/instances/ as you say them here.
+      value: Thank you for running Anahita. What you write here is public. We look at each server, and those we add go on www.anahita.io/instances/ as you say them here.
   - type: input
     id: address
     attributes:

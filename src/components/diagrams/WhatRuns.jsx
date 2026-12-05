@@ -9,9 +9,9 @@ import { backing, groups } from '../../data/services';
 import { Diagram, DiagramIcon, Link, color } from './parts';
 import { BlueskyMark } from './marks';
 
-// What runs on an instance, drawn from src/data/services.js, as the recipes
+// What runs on a server, drawn from src/data/services.js, as the recipes
 // draw it (anahita-recipes' docs/what-runs.py): the services always run, a
-// row for each kind, with what each gives; those run only if the site
+// row for each kind, with what each gives; those run only if the server
 // offers what they bring (dashed); what keeps the data; and what runs by
 // the clock or once. Flat: fills and thin lines, no shadows. The neutrals
 // are the theme's, so it follows light and dark; TONE says whether the
@@ -97,10 +97,10 @@ const legend = [
     ['safety', 'signing in, and safety'],
     ['shared', 'shared, over gRPC'],
   ] : []),
-  ['dashed', 'only if the site offers it'],
+  ['dashed', 'only if the server offers it'],
 ];
 
-const label = `Anahita's apps (web, mobile and command line) and other servers, on the fediverse and on Bluesky and the Atmosphere, reach an instance through one gateway, and the web app through web-shell. ${always.length} services always run, each with what it gives: ${always.map((name) => (gives[name] ? `${name}, ${gives[name]}` : name)).join('; ')}. ${shared.length} are shared by the others over gRPC: the graph, files and email. ${offered.length + 1} others, drawn dashed, run only if the site offers what they bring: ${[...offered, webShell].map(({ brings }) => brings.toLowerCase()).join('; ')}. ${backing.map(({ name }) => name).join(', ')} keep the data, and ${jobs.join(' and ')} run by the clock or once.`;
+const label = `Anahita's apps (web, mobile and command line) and other servers, on the fediverse and on Bluesky and the Atmosphere, reach a server through one gateway, and the web app through web-shell. ${always.length} services always run, each with what it gives: ${always.map((name) => (gives[name] ? `${name}, ${gives[name]}` : name)).join('; ')}. ${shared.length} are shared by the others over gRPC: the graph, files and email. ${offered.length + 1} others, drawn dashed, run only if the server offers what they bring: ${[...offered, webShell].map(({ brings }) => brings.toLowerCase()).join('; ')}. ${backing.map(({ name }) => name).join(', ')} keep the data, and ${jobs.join(' and ')} run by the clock or once.`;
 
 const mono = 'ui-monospace, SFMono-Regular, Menlo, monospace';
 const panelFill = 'var(--mui-palette-action-hover)';
@@ -283,7 +283,7 @@ function Wide() {
       <Senders x={560} y={clients} w={240} h={80} title="Other servers" items={SERVERS} />
 
       <rect x={0} y={frame} width={W} height={frameBottom - frame} rx={12} style={{ fill: panelFill, stroke: color.border }} />
-      <Label x={16} y={frame + 22}>One instance</Label>
+      <Label x={16} y={frame + 22}>One server</Label>
       <Link d={curve(230, 80, 156, door - 4)} />
       <Link d={curve(320, 80, 440, door - 4)} />
       <Link d={curve(680, 80, 520, door - 4)} />
@@ -299,7 +299,7 @@ function Wide() {
       {shared.map((name, i) => <Service key={name} name={name} kind="shared" x={32 + i * 189} y={sharedY} w={181} />)}
 
       <rect x={right.x} y={panel} width={right.w} height={rightH} rx={10} style={{ fill: color.paper, stroke: color.border }} />
-      <Label x={648} y={panel + 24}>Only if the site offers it</Label>
+      <Label x={648} y={panel + 24}>Only if the server offers it</Label>
       {offered.map((service, i) => (
         <Box2 key={service.name} x={648} y={grid + i * 50} w={280} h={42} title={service.brings} line={service.name} dashed dot={accent('offered')} monoLine />
       ))}
@@ -347,7 +347,7 @@ function Narrow() {
       <Senders x={212} y={0} w={148} h={80} title="Other servers" items={SERVERS} />
 
       <rect x={0} y={frame} width={W} height={frameBottom - frame} rx={12} style={{ fill: panelFill, stroke: color.border }} />
-      <Label x={16} y={frame + 22}>One instance</Label>
+      <Label x={16} y={frame + 22}>One server</Label>
       <Link d={curve(70, 80, 90, door - 4)} />
       <Link d={curve(140, 80, 240, door - 4)} />
       <Link d={curve(286, 80, 286, door - 4)} />
@@ -361,7 +361,7 @@ function Narrow() {
       {shared.map((name, i) => <Service key={name} name={name} kind="shared" x={16 + (i % 2) * 168} y={sharedY + Math.floor(i / 2) * 52} w={160} />)}
 
       <rect x={8} y={offeredY} width={W - 16} height={offeredH} rx={10} style={{ fill: color.paper, stroke: color.border }} />
-      <Label x={16} y={offeredY + 24}>Only if the site offers it</Label>
+      <Label x={16} y={offeredY + 24}>Only if the server offers it</Label>
       {offered.map((service, i) => (
         <Box2 key={service.name} x={16} y={offeredY + 40 + i * 50} w={W - 32} h={42} title={service.brings} line={service.name} dashed dot={accent('offered')} monoLine />
       ))}
@@ -378,7 +378,7 @@ function Narrow() {
   );
 }
 
-// What runs on an instance, and what a site may leave out.
+// What runs on a server, and what it may leave out.
 export default function WhatRuns() {
   return (
     <Card data-pagefind-ignore sx={{ p: { xs: 2, md: 4 } }}>

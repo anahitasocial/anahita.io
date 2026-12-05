@@ -40,7 +40,7 @@ export default function Docs() {
     <>
       <PageHeader
         title="Docs"
-        subtitle="Anahita is a server you run and apps people use. How to set up an instance, keep it running, make it your own, and build on it. The docs live with the code, so they change when it does."
+        subtitle="Anahita is a server you run and apps people use. How to set up a server, keep it running, make it your own, and build on it. The docs live with the code, so they change when it does."
       />
       <Section
         small
@@ -68,7 +68,7 @@ export default function Docs() {
         id="recipes"
         icon={<Icon name="recipes" />}
         title="Anahita Recipes"
-        subtitle="Sites ready to run on one server, for each purpose: a folder to copy, its settings chosen and explained, and every task one make word. No knowledge of Kubernetes needed. Each opens its folder on GitHub."
+        subtitle="Servers ready to run on one machine, for each purpose: a folder to copy, its settings chosen and explained, and every task one make word. No knowledge of Kubernetes needed. Each opens its folder on GitHub."
       >
         <Cards items={recipes} md={4} />
       </Section>

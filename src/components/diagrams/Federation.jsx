@@ -4,7 +4,7 @@ import { BlueskyMark } from './marks';
 import { Caption, Diagram, Link, Node, Overline } from './parts';
 
 const label =
-  'On the fediverse, your instance is a server among servers such as mastodon.social and pixelfed.social. On Bluesky it is an app, for whoever connects their own account. Only public posts go out, and only for those who turn it on.';
+  'On the fediverse, your server is one among others such as mastodon.social and pixelfed.social. On Bluesky it is an app, for whoever connects their own account. Only public posts go out, and only for those who turn it on.';
 
 function Wide() {
   return (
@@ -17,7 +17,7 @@ function Wide() {
       <Link d="M220 150 L366 150" both />
       <Link d="M220 232 C300 232 290 150 366 150" both />
 
-      <Overline x={480} y={80} anchor="middle">YOUR INSTANCE</Overline>
+      <Overline x={480} y={80} anchor="middle">YOUR SERVER</Overline>
       <Node x={370} y={92} w={220} h={116} accent icon={DnsOutlined} title="your-school.example" lines={['Anahita Services', '@ana@your-school.example']} />
 
       <Overline x={740} y={24}>BLUESKY · AS AN APP</Overline>
@@ -39,7 +39,7 @@ function Narrow() {
       <Node x={0} y={100} w={360} h={52} title="Any fediverse server" lines={['GoToSocial, Akkoma…']} size={14} />
       <Link d="M180 152 L180 206" both />
 
-      <Overline x={40} y={198}>YOUR INSTANCE</Overline>
+      <Overline x={40} y={198}>YOUR SERVER</Overline>
       <Node x={40} y={210} w={280} h={110} accent icon={DnsOutlined} title="your-school.example" lines={['Anahita Services', '@ana@your-school.example']} size={14} />
 
       <Link d="M180 320 L180 390" both dashed />
@@ -53,7 +53,7 @@ function Narrow() {
   );
 }
 
-// How an instance takes part: a server on the fediverse, an app on Bluesky.
+// How a server takes part: one among others on the fediverse, an app on Bluesky.
 export default function Federation() {
   return (
     <Box data-pagefind-ignore>

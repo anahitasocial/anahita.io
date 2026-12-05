@@ -12,7 +12,7 @@ import { toHtml } from '../../lib/markdown';
 
 export const metadata = {
   title: 'FAQ',
-  description: 'The fediverse, instances, Bluesky, federation, the graph, the chronological feed, tracking, and what it takes to run Anahita.',
+  description: 'The fediverse, servers, Bluesky, federation, the graph, the chronological feed, tracking, and what it takes to run Anahita.',
 };
 
 const diagrams = {
@@ -28,7 +28,7 @@ export default async function Faq() {
     <>
       <PageHeader
         title="FAQ"
-        subtitle="The fediverse, instances and Bluesky, and what makes Anahita different, in plain words."
+        subtitle="The fediverse, servers and Bluesky, and what makes Anahita different, in plain words."
       />
       <Container sx={{ pt: { xs: 6, md: 8 } }}>
         {questions.map(({ id, question, diagram }, index) => {

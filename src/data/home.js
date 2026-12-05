@@ -11,7 +11,7 @@ export const promises = [
   {
     icon: 'public',
     title: 'Globally connected',
-    text: 'ActivityPub and the AT Protocol are built in: your instance reaches the fediverse and Bluesky, and each person chooses whether to take part.',
+    text: 'ActivityPub and the AT Protocol are built in: your server reaches the fediverse and Bluesky, and each person chooses whether to take part.',
   },
   {
     icon: 'schedule',
@@ -62,8 +62,8 @@ export const features = [
       'OTP by email',
     ],
   },
-  { icon: 'flag', title: 'Moderation', text: 'Reports gathered into cases, with your own reasons and rules. Refuse a whole server, or one account on the fediverse or Bluesky.', wide: true },
-  { icon: 'download', title: 'Your data', text: 'Download a complete copy of your data at any time. Move between Mastodon and Anahita instances with your social graph: your followers, and who you follow, block and mute.', wide: true },
+  { icon: 'flag', title: 'Moderation', text: 'Reports gathered into cases, with your own reasons and rules. Refuse a whole server, or one account on another.', wide: true },
+  { icon: 'download', title: 'Your data', text: 'Download a complete copy of your data at any time. Move between Mastodon and Anahita servers with your social graph: your followers, and who you follow, block and mute.', wide: true },
 ];
 
 // "Built on a graph": what the graph does for each part of Anahita, from
@@ -99,7 +99,7 @@ export const audiences = [
   { title: 'Non-profits', text: 'Reach your community without renting it from a centralised platform.' },
 ];
 
-// "Start your own instance": the ways to begin. `doc` is a page of Anahita
+// "Start your own server": the ways to begin. `doc` is a page of Anahita
 // Services' docs, linked once those are on the site; the Docs page until then.
 export const start = [
   {
@@ -119,7 +119,7 @@ export const start = [
   {
     icon: 'smart_toy',
     title: 'Work with an agent',
-    text: 'The docs are written for people and AI agents alike. Point your coding assistant at them, and set up and run your instance together.',
+    text: 'The docs are written for people and AI agents alike. Point your coding assistant at them, and set up and run your server together.',
     action: 'For agents',
     href: '/docs/#for-builders',
   },

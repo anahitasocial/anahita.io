@@ -1,6 +1,6 @@
 // Anahita Services, one by one, from anahita-services' docs/architecture.md
 // ("Services"). `doc` is the page of its docs that describes it; `optional`
-// marks what an instance may leave out, and `brings` what it is left out
+// marks what a server may leave out, and `brings` what it is left out
 // with, as the diagram at the top of the Services page says it; `icon` is named in
 // src/app/products/services/page.jsx. `details` are what each does that is
 // worth knowing, only what is built, each checked against the service's
@@ -76,7 +76,7 @@ export const groups = [
           ['One gate', 'feeds, search, notifications and recommendations all ask one check of who may see what.'],
           ['Identifiers for good', 'every node has a random UUID that never changes, used in every address other servers are given.'],
           ['Threads in one go', 'up to ten notes, each with words and photos, a GIF, a video or a sound, saved in order.'],
-          ['What a site offers', 'one file says which kinds of profile and post a site offers; every profile has only those, and the rest is refused.'],
+          ['What a server offers', 'one file says which kinds of profile and post a server offers; every profile has only those, and the rest is refused.'],
           ['Purges that finish', 'deleting a profile’s posts goes in batches it can resume, and keeps its handle from being taken.'],
         ],
       },
@@ -97,7 +97,7 @@ export const groups = [
           ['Quotes by consent', 'authors choose who may quote them, and can take their post out of any quote.'],
           ['Who may reply', 'anyone, nobody, followers, people they follow or people mentioned; and replies can be hidden.'],
           ['Private saves', 'what somebody saves is seen by them alone: nothing is counted, and the author is never told.'],
-          ['Content warnings', 'any post can carry one, given by its author or by the administrators, and it goes with the post to the fediverse and Bluesky; each reader chooses, kind by kind, to show it, be warned or hide it.'],
+          ['Content warnings', 'any post can carry one, given by its author or by the administrators, and it goes with the post to federated servers; each reader chooses, kind by kind, to show it, be warned or hide it.'],
           ['Made with AI', 'a mark for pictures and video made or changed by AI, chosen for the author when the file says so; shown under the post, not over it.'],
         ],
       },
@@ -128,9 +128,9 @@ export const groups = [
           ['Several sizes', 'MP4 at 1080, 720 and 360 by default, up to 4K, with a poster frame.'],
           ['Nothing hidden in the file', 'every file shown is encoded afresh, and the original is deleted.'],
           ['GIFs as loops', 'animated GIFs become silent looping videos, a fraction of the size.'],
-          ['Sounds', 'MP3, M4A, Ogg, Opus, WAV or FLAC, up to an hour, posted as a sound with its cover; or recorded in the page, where the instance allows it. Brought to an even loudness, with a cover chosen as it is posted, or the author’s photo.'],
+          ['Sounds', 'MP3, M4A, Ogg, Opus, WAV or FLAC, up to an hour, posted as a sound with its cover; or recorded in the page, where the server allows it. Brought to an even loudness, with a cover chosen as it is posted, or the author’s photo.'],
           ['Sounds elsewhere', 'Mastodon plays the sound itself, its cover beside it; Bluesky, which takes no sound, plays it as a video, its cover still.'],
-          ['Videos from elsewhere', 'a video from Bluesky or the fediverse is copied here the first time it is played, and plays from this instance.'],
+          ['Videos from elsewhere', 'a video from another server is copied here the first time it is played, and plays from this server.'],
           ['Checked on every play', 'each play checks again that the viewer may see the post.'],
         ],
       },
@@ -143,7 +143,7 @@ export const groups = [
           ['Any language', 'letters of any script, digits and emoji, whatever their case.'],
           ['Fair trending', 'each profile counts once, only public posts count, and the window is the operator’s.'],
           ['Suggestions while writing', 'offered as you type, or from the title (“open science” finds #OpenScience).'],
-          ['From elsewhere too', 'a hashtag in a post from another server leads to this instance’s own page for it.'],
+          ['From elsewhere too', 'a hashtag in a post from another server leads to this server’s own page for it.'],
         ],
       },
       {
@@ -164,7 +164,7 @@ export const groups = [
         details: [
           ['With permissions', 'each profile chooses who may like what it posts: followers by default.'],
           ['Lists that respect privacy', 'who liked a post shows only the people its reader may see.'],
-          ['Across networks', 'likes cross to and from the fediverse and Bluesky.'],
+          ['Across networks', 'likes cross to and from other servers.'],
         ],
       },
     ],
@@ -184,7 +184,7 @@ export const groups = [
           ['Never wider', 'a shared feed shows each reader only what they could already see.'],
           ['Share, copy, pin', 'feeds can be shared, found, copied and kept on the home page.'],
           ['Every feed to browse', 'the Feeds page lists every feed a reader may see, newest first and never ranked.'],
-          ['This instance’s timeline', 'a feed of everyone, posted on this instance, needs nothing else; shared, it is its public timeline.'],
+          ['This server’s timeline', 'a feed of everyone, posted on this server, needs nothing else; shared, it is its public timeline.'],
           ['Readable addresses', 'a feed is at /feeds/12-arts-design, its name after its number.'],
           ['Threads in lists', 'a post its writer went on under shows the next note and how many there are.'],
         ],
@@ -233,7 +233,7 @@ export const groups = [
       {
         name: 'activitypub-service',
         icon: 'fediverse',
-        text: 'Makes the instance a server of the fediverse, for the people who choose to be found there.',
+        text: 'Joins this server to the fediverse, for the people who choose to be found there.',
         doc: 'federation',
         optional: true,
         brings: 'The fediverse',
@@ -243,7 +243,7 @@ export const groups = [
           ['Signed and checked', 'each person has their own signing keys, kept encrypted; every message in is checked against its sender.'],
           ['Delivered', 'sending is retried for two days, and what goes missing is found and sent again.'],
           ['Refusing servers', 'super administrators can refuse a domain and everything under it, on the fediverse and on Bluesky.'],
-          ['Refusing accounts', 'administrators can refuse one account on the fediverse or Bluesky for the whole instance; what was here of it is removed, and nothing more is taken from it or sent to it.'],
+          ['Refusing accounts', 'administrators can refuse one account from another server for the whole server; what was here of it is removed, and nothing more is taken from it or sent to it.'],
           ['Moving', 'somebody followed from here who moves is followed at their new account; a person here moves in from another account, or away after proving who they are, their followers going with them and the old profile pointing the way, as on Mastodon.'],
           ['From their own server', 'a page on Mastodon or Pixelfed sends somebody from here to follow or answer it here; a visitor from another server is sent to their own to follow a profile or answer a post here.'],
         ],
@@ -259,7 +259,7 @@ export const groups = [
           ['For everyone', 'anybody can follow Bluesky profiles from here, without a Bluesky account.'],
           ['Post as yourself', 'connect your Bluesky account to post, reply, like, repost and follow there.'],
           ['Password never kept', 'the app password is traded once for a token, which is kept encrypted.'],
-          ['Refused by DID', 'a Bluesky account the instance refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
+          ['Refused by DID', 'a Bluesky account the server refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
           ['Bring your follows', 'follow here the people you already follow on Bluesky.'],
           ['Videos as videos', 'videos and sounds up to ten minutes go as Bluesky’s own videos, through its video service.'],
         ],
@@ -287,7 +287,7 @@ export const groups = [
         brings: 'Cards for links',
         details: [
           ['Safe fetching', 'web addresses only; private and internal addresses are refused, and every redirect is checked again.'],
-          ['Private reading', 'the picture is served from this instance, so reading a note tells the linked site nothing.'],
+          ['Private reading', 'the picture is served from this server, so reading a note tells the linked site nothing.'],
           ['Cards that last', 'the card is kept with the note, and reads the same if the page changes or goes.'],
         ],
       },
@@ -304,9 +304,9 @@ export const groups = [
         details: [
           ['Cases, not piles', 'everyone who reports the same thing joins one case.'],
           ['Your own reasons', 'the list of reasons can be replaced with your own, in your languages.'],
-          ['Rules', 'a report can name a site’s, group’s or event’s rule; group administrators see those without the reporters’ names.'],
+          ['Rules', 'a report can name the server’s, a group’s or an event’s rule; group administrators see those without the reporters’ names.'],
           ['Reporters protected', 'the person reported is never told who reported them.'],
-          ['Acted on from the case', 'a spammer here removed at once, or an account from the fediverse or Bluesky refused for the whole instance, and the case closes.'],
+          ['Acted on from the case', 'a spammer here removed at once, or an account from another server refused for the whole server, and the case closes.'],
         ],
       },
       {

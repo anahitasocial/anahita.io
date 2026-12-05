@@ -211,10 +211,10 @@ export default function Home() {
         title="Fediverse & Bluesky ready"
         subtitle={
           <>
-            Through <Strong>ActivityPub</Strong>, your instance joins the fediverse as an equal; through
+            Through <Strong>ActivityPub</Strong>, your server joins the fediverse as an equal; through
             the <Strong>AT{'\u00a0'}Protocol</Strong>, it reaches Bluesky and the rest of the ATmosphere. Anahita is
             committed to both open networks and to growing with them. Each profile chooses whether to
-            participate in the fediverse or Bluesky, and no posted content leaves without consent.
+            participate in each, and no posted content leaves without consent.
           </>
         }
       >
@@ -251,7 +251,7 @@ export default function Home() {
       <Section
         icon={<Icon name="smart_toy" />}
         title="Anahita AI"
-        subtitle="Help from a language model your instance chooses, and can run on its own machines. It drafts, and people decide. Alt-text drafts are being built first. Then open science: citations from the papers people share, and the graph grown into a map of what a community knows, with answers that cite their sources."
+        subtitle="Help from a language model your server chooses, and can run on its own machines. It drafts, and people decide. Alt-text drafts are being built first. Then open science: citations from the papers people share, and the graph grown into a map of what a community knows, with answers that cite their sources."
       >
         <Button component={Link} href="/ai/" variant="outlined" data-pagefind-ignore>
           About Anahita AI
@@ -260,7 +260,7 @@ export default function Home() {
 
       <Section
         id="start"
-        title="Start your own instance"
+        title="Start your own server"
         subtitle="Everything you need is here, and free: the code, the docs, and guides to running it."
       >
         <Grid container spacing={2}>

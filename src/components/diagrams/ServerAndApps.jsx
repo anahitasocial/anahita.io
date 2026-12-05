@@ -10,7 +10,7 @@ import { BlueskyMark } from './marks';
 import { Caption, Diagram, DiagramIcon, Link, Node, Overline, color } from './parts';
 
 const label =
-  'Anahita Web, Mobile and CLI reach Anahita Services, your instance, through one open API. Your instance speaks to the fediverse and to Bluesky.';
+  'Anahita Web, Mobile and CLI reach Anahita Services, your server, through one open API. Your server speaks to the fediverse and to Bluesky.';
 
 // The services by their short names, as on the Products page; nginx is the
 // gateway, drawn on its own.
@@ -49,7 +49,7 @@ function Server({ x, y, w, width }) {
         {/* The icon and the name, centred together (the name is about 144 wide). */}
         <DiagramIcon icon={DnsOutlined} x={x + w / 2 - 86} y={y + 16} size={22} />
         <text x={x + w / 2 - 58} y={y + 34} style={{ fill: color.text, fontSize: 17, fontWeight: 500 }}>Anahita Services</text>
-        <Caption x={x + w / 2} y={y + 54}>your instance</Caption>
+        <Caption x={x + w / 2} y={y + 54}>your server</Caption>
         <Node x={inner.x} y={gateway} w={inner.w} h={52} title="One gateway" lines={['nginx']} size={14} />
         <rect x={inner.x} y={services} width={inner.w} height={servicesH} rx={12} style={{ fill: color.paper, stroke: color.border }} />
         <text x={x + w / 2} y={services + 24} textAnchor="middle" style={{ fill: color.text, fontSize: 14, fontWeight: 500 }}>Services</text>

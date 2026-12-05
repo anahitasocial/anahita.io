@@ -24,7 +24,9 @@ anybody changing it, a person or an agent.
    followers; "profile", "location".
 2. The products are Anahita Services, Anahita Web, Anahita Mobile and
    Anahita CLI; `anahita-web` and the like only for the repositories. What
-   an operator runs is an instance. Anahita Services is the **Server**;
+   an operator runs is a **server**, the word the fediverse and the
+   Atmosphere both use; never "instance" (anahita-web's wording rule 10).
+   Anahita Services is the **Server**;
    Web, Mobile and CLI are the **Apps**.
    Those who use Anahita are **people**: "each person", "people", "you";
    never "users".

@@ -11,8 +11,8 @@ export const questions = [
   },
   {
     id: 'instance',
-    question: 'What is an instance?',
-    answer: `One server of the fediverse: one install of the software, at its own address, run by somebody for a community. Your Anahita instance is Anahita Services, running on your own machines or in your cloud, at your domain. People reach it through the apps: Anahita Web today, Anahita Mobile and Anahita CLI to come. On the fediverse its members are known as \`@name@your-domain\`, once they turn federation on.`,
+    question: 'What is a server?',
+    answer: `One server of the fediverse: one install of the software, at its own address, run by somebody for a community. Your Anahita server is Anahita Services, running on your own machines or in your cloud, at your domain. People reach it through the apps: Anahita Web today, Anahita Mobile and Anahita CLI to come. On the fediverse its members are known as \`@name@your-domain\`, once they turn federation on.`,
     diagram: 'server-and-apps',
   },
   {
@@ -34,13 +34,13 @@ That said, Mastodon and Pixelfed are great projects maintained by hard-working v
   {
     id: 'opt-in',
     question: 'Is federation on by default?',
-    answer: `No. Nobody is on the fediverse until they turn it on for themselves, and only public posts ever leave: followers-only and members-only posts, and everything on an instance kept to its members, stay at home. Bluesky is the same, for whoever connects their own account. What reaches another server cannot be called back, so it is always a choice. Groups and events stay on the instance.`,
+    answer: `No. Nobody is on the fediverse until they turn it on for themselves, and only public posts ever leave: followers-only and members-only posts, and everything on a server kept to its members, stay at home. Bluesky is the same, for whoever connects their own account. What reaches another server cannot be called back, so it is always a choice. Groups and events stay on the server.`,
     diagram: 'federation',
   },
   {
     id: 'refusing',
-    question: 'Can an instance keep out a server, or one account?',
-    answer: `Yes, both. Super administrators can refuse a whole server, a domain and everything under it, on the fediverse or on Bluesky: nothing is taken from it, nothing is sent to it, and nobody on it can be looked up. Administrators can refuse one account, on either network, for the whole instance: it is kept out by what does not change, its address or its Bluesky DID, and what was here of it is removed. Both lists are in Site settings, under Federated, and an account can also be refused from its profile or from a report about it. Each person can still block whoever they like, for themselves. See [Servers that are refused](/docs/services/federation/#servers-that-are-refused) and [Accounts that are refused](/docs/services/federation/#accounts-that-are-refused).`,
+    question: 'Can a server keep out another, or one account?',
+    answer: `Yes, both. Super administrators can refuse a whole server, a domain and everything under it, on the fediverse or on Bluesky: nothing is taken from it, nothing is sent to it, and nobody on it can be looked up. Administrators can refuse one profile from another server, for the whole server: it is kept out by what does not change, its address or its Bluesky DID, and what was here of it is removed. Both lists are in Server settings, under Federated, and a profile can also be refused from its own page or from a report about it. Each person can still block whoever they like, for themselves. See [Servers that are refused](/docs/services/federation/#servers-that-are-refused) and [Profiles that are refused](/docs/services/federation/#profiles-that-are-refused).`,
   },
   {
     id: 'graph',

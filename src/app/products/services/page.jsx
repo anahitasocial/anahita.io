@@ -45,7 +45,7 @@ import rounder from '../../../lib/corners';
 
 export const metadata = {
   title: 'Anahita Services',
-  description: 'The server, one service at a time: what each does, and which an instance may leave out.',
+  description: 'The server, one service at a time: what each does, and which a server may leave out.',
 };
 
 const icons = {
@@ -168,7 +168,7 @@ export default function Services() {
         title="Anahita Services"
         subtitle="The server, one service at a time. Each does one thing, all are reached through one gateway, and the optional ones can be left out."
       />
-      {/* What runs, and what a site may leave out: the dashed ones. */}
+      {/* What runs, and what a server may leave out: the dashed ones. */}
       <Section>
         <WhatRuns />
       </Section>

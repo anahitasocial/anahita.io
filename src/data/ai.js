@@ -8,15 +8,15 @@ export const ai = {
   description:
     'Anahita AI: open-source AI for a self-hosted social network on the fediverse. Alt-text drafts, translation, and open science on a knowledge graph.',
   subtitle:
-    'Open-source AI for Anahita, the self-hosted social network on the fediverse and Bluesky, with a language model each instance chooses and can run on its own machines. It drafts, and people decide. Alt-text drafts are in development; the rest is coming soon.',
+    'Open-source AI for Anahita, the self-hosted social network on the fediverse and Bluesky, with a language model each server chooses and can run on its own machines. It drafts, and people decide. Alt-text drafts are in development; the rest is coming soon.',
 };
 
 // How it is built, in the order the plan gives them.
 export const principles = [
-  ['Off unless turned on', 'An instance without it shows none of it. Its administrators turn it on and choose the model.'],
-  ['Your model, or one you choose', 'A model run on the instance’s own machines through Ollama or any OpenAI-compatible server, or Anthropic’s Claude.'],
+  ['Off unless turned on', 'A server without it shows none of it. Its administrators turn it on and choose the model.'],
+  ['Your model, or one you choose', 'A model run on the server’s own machines through Ollama or any OpenAI-compatible server, or Anthropic’s Claude.'],
   ['It suggests, people decide', 'A draft is edited by its author before anything is saved. A flag goes to a person. Nothing is removed, hidden or ranked by a model.'],
-  ['Nobody is tracked', 'Statistics are counts for the whole site, never for one profile. Suggestions come only from interests a person states. The feed stays chronological.'],
+  ['Nobody is tracked', 'Statistics are counts for the whole server, never for one profile. Suggestions come only from interests a person states. The feed stays chronological.'],
   ['Nothing waits for it', 'A service of its own, beside the others. When it is slow or stopped, only its buttons are missing.'],
 ];
 
@@ -26,7 +26,7 @@ export const current = {
   text: 'Suggest, beside a photo’s description in the composer: a model describes the photo, and the author changes what they like before posting. For people who use screen readers, and for search.',
   details: [
     ['The author decides', 'nothing is saved until they post, and a line beside Suggest says the words are a draft'],
-    ['Where the photo goes', 'to the model the instance chose; with a provider outside the instance, the line says which'],
+    ['Where the photo goes', 'to the model the server chose; with a provider outside the server, the line says which'],
     ['Why first', 'the quickest to build, and it takes every step the later features take'],
     ['How it fits', 'descriptions are already kept with each photo and carried to Mastodon and Bluesky'],
   ],
@@ -36,12 +36,12 @@ export const planned = [
   {
     name: 'Ask, for administrators',
     icon: 'query_stats',
-    text: 'Questions in plain words, such as “how many new accounts this week?”, answered from the site’s statistics, with the numbers and the period they came from. Counts for the whole site only.',
+    text: 'Questions in plain words, such as “how many new accounts this week?”, answered from the server’s statistics, with the numbers and the period they came from. Counts for the whole server only.',
   },
   {
     name: 'Translation',
     icon: 'translate',
-    text: 'Translate under a post in another language, from the fediverse or Bluesky, with the original a tap away. Through LibreTranslate, DeepL or the instance’s own model.',
+    text: 'Translate under a post in another language, from this server or another, with the original a tap away. Through LibreTranslate, DeepL or the server’s own model.',
   },
   {
     name: 'A thread in brief',
@@ -85,7 +85,7 @@ export const science = {
     {
       name: 'Answers with their sources',
       icon: 'bookmark',
-      text: 'A question asked of a group or a site, answered only from its posts, each claim linked to the post it came from, and “nothing here says” when nothing does.',
+      text: 'A question asked of a group or a server, answered only from its posts, each claim linked to the post it came from, and “nothing here says” when nothing does.',
     },
     {
       name: 'Related work',
@@ -100,11 +100,11 @@ export const questions = [
   {
     question: 'Does Anahita send posts to an AI company?',
     answer:
-      'Only if an instance’s administrators choose a provider outside the instance, and then only what is open to everybody, or a photo its author asks a draft for. A model run on the instance’s own machines sends nothing anywhere.',
+      'Only if a server’s administrators choose a provider outside the server, and then only what is open to everybody, or a photo its author asks a draft for. A model run on the server’s own machines sends nothing anywhere.',
   },
   {
-    question: 'Can an instance run its own model?',
-    answer: 'Yes. Ollama, or any server that speaks the OpenAI-compatible API, on the instance’s own machines; that is what the docs lead with.',
+    question: 'Can a server run its own model?',
+    answer: 'Yes. Ollama, or any server that speaks the OpenAI-compatible API, on the server’s own machines; that is what the docs lead with.',
   },
   {
     question: 'Will a model decide what people see?',

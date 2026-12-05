@@ -8,7 +8,7 @@ export function generateStaticParams() {
   return getSources().map(({ key }) => ({ source: key }));
 }
 
-// The recipes there are, at the end of the server's Start here: a site
+// The recipes there are, at the end of the server's Start here: a server
 // ready to run is where most begin. They open on GitHub.
 const START = 'Start here';
 const recipeLinks = recipes
