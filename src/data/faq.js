@@ -23,15 +23,11 @@ export const questions = [
   {
     id: 'different',
     question: 'How is Anahita different from Mastodon or Pixelfed?',
-    answer: `Mastodon and Pixelfed are popular decentralized apps for sharing updates, photos and videos with friends and followers. They are monolithic applications that serve one purpose very well: helping people and communities launch their own social networks and connecting them all.
-
-Anahita offers a flexible foundation for social networks that can grow and evolve. Its modular services and social graph make it adaptable, from a small community to a network serving hundreds of thousands, and easier to extend with new capabilities. In addition, support for both ActivityPub and the Bluesky ATProtocol connects Anahita communities with people across the Fediverse and the ATmosphere.
-
-Use Anahita to launch a social platform for a neighbourhood, library, university, city hall, news agency, or local arts and events community. Then, build your own custom services and client-side apps to extend Anahita and create knowledge systems, learning management systems, open data, open science and citizen science platforms, and tools for open-source journalism and open-source intelligence (OSINT).
+    answer: `Mastodon and Pixelfed are ready-to-use social networks, each built to do one thing well. Anahita takes a different approach: it gives you the building blocks to create your own platform. You can shape and expand it by adding microservices as you need them, and scale from a single person to hundreds of thousands by adding machines, not starting over. Start with an [Anahita Recipe](/docs/#recipes), a server configured for a specific purpose, then build from there.
 
 For a feature-by-feature comparison, see [Anahita, Mastodon and Pixelfed side by side](https://fedidb.com/software/compare?software=anahita,mastodon,pixelfed) on FediDB.
 
-That said, Mastodon and Pixelfed are great projects maintained by hard-working volunteers and community members; if you decide to use their software, please send them funds, and donate your time and software development skills.`,
+Mastodon and Pixelfed are also excellent projects, sustained by dedicated volunteers and community members. If you use either one, consider supporting the people behind it with a donation, your time, or your development skills.`,
   },
   {
     id: 'opt-in',
