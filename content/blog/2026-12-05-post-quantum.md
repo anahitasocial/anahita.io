@@ -22,16 +22,17 @@ In Anahita, these connections now agree their keys that way:
 1. A browser or an app to the server, through an ingress such as Traefik.
 2. One service to another inside the server, where each side also proves who it is with a certificate.
 3. The services to the event bus that carries news between them, now RabbitMQ 4.4.
-4. An Anahita server connects to other servers on the Fediverse and the Atmosphere, whenever the other side offers it.
+4. The services to Valkey, which keeps sessions and rate limits.
+5. An Anahita server to other servers on the Fediverse and the Atmosphere, whenever the other side offers it.
 
-The database is now reached over TLS as well, its certificate checked, and plain text refused. Its key exchange stays classical until the server runs MySQL 26, the first to agree a post-quantum key; Anahita offers one already.
+The database is now reached over TLS as well, its certificate checked, and plain text refused. Its key exchange stays classical until the server runs MySQL 26, the first to agree on a post-quantum key; Anahita already offers one.
 
 ## What is still to come
 
-Signatures prove who is speaking, rather than keep a secret, so a quantum computer could forge one only once it exists: nothing recorded today is at risk from them. Certificates, sign-in tokens and the signatures servers put on what they send each other are still classical, and will change as their standards do, starting with post-quantum certificates from Let’s Encrypt.
+Signatures prove who is speaking, rather than keep a secret, so a quantum computer could forge one only once it exists: nothing recorded today is at risk from them. The change has begun all the same. Anahita reads newer HTTP Message Signatures (RFC 9421) from other servers, including ones made with ML-DSA-44, the post-quantum signature standard, and every profile publishes its own ML-DSA-44 key alongside its RSA key. It will sign with that key once other servers read such signatures. Certificates and sign-in tokens remain classical and will change as standards evolve, starting with post-quantum certificates from Let’s Encrypt.
 
 ## Nothing to turn on
 
-Anyone running an Anahita server gets this with the next Birth release. Nothing needs setting, and nothing breaks: a browser or server that doesn't know the new exchange agrees a classical key, as before. Upgrading moves the event bus to RabbitMQ 4.4, which starts afresh, and the changelog says how.
+Anyone running an Anahita server has this from v1.11.0. Nothing needs setting, and nothing breaks: a browser or server that doesn't know the new exchange agrees on a classical key, as before. Upgrading moves the event bus to RabbitMQ 4.4, which starts afresh, and the changelog says how.
 
 The [documentation](/docs/services/post-quantum/) lists every connection, which are post-quantum today and which are not yet, and the one command that shows it for your own server.
