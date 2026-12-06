@@ -29,6 +29,8 @@ Anahita offers a flexible foundation for social networks that can grow and evolv
 
 Use Anahita to launch a social platform for a neighbourhood, library, university, city hall, news agency, or local arts and events community. Then, build your own custom services and client-side apps to extend Anahita and create knowledge systems, learning management systems, open data, open science and citizen science platforms, and tools for open-source journalism and open-source intelligence (OSINT).
 
+For a feature-by-feature comparison, see [Anahita, Mastodon and Pixelfed side by side](https://fedidb.com/software/compare?software=anahita,mastodon,pixelfed) on FediDB.
+
 That said, Mastodon and Pixelfed are great projects maintained by hard-working volunteers and community members; if you decide to use their software, please send them funds, and donate your time and software development skills.`,
   },
   {
