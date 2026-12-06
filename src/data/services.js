@@ -243,7 +243,7 @@ export const groups = [
         details: [
           ['Both ways', 'follows, notes, photos, videos, articles, replies, likes and reposts, with Mastodon, Pixelfed, GoToSocial and others.'],
           ['Asked, not followed', 'somebody who approves their followers is asked, and the request waits for their yes, as on Mastodon; their profile is read again when it is opened and an hour old, so a change there shows here.'],
-          ['Signed and checked', 'each person has their own signing keys, kept encrypted; every message in is checked against its sender.'],
+          ['Signed and checked', 'each person has their own signing keys, RSA and ML-DSA-44 (post-quantum), kept encrypted; every message in is checked against its sender, whichever kind of HTTP signature it carries.'],
           ['Delivered', 'sending is retried for two days, and what goes missing is found and sent again.'],
           ['Refusing servers', 'super administrators can refuse a domain and everything under it, on the fediverse and on Bluesky, one by one or from a list shared as Mastodon’s CSV.'],
           ['Camera details', 'EXIF data sent with each photo and read from others, as Pixelfed and Vernissage send it, only while its author shares it.'],
