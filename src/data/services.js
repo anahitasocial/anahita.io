@@ -63,9 +63,10 @@ export const groups = [
       {
         name: 'identity-image-service',
         icon: 'account',
-        text: 'The avatars and covers of profiles and posts.',
+        text: 'The profile photos and cover photos of profiles, and the covers of posts.',
         details: [
           ['Safe images', 'each upload is judged by its bytes, turned upright and encoded afresh; nothing is kept as it arrived.'],
+          ['Placed by hand', 'a cover is dragged up or down into place over its band, and a profile photo’s subject marked, so every crop keeps them in view.'],
           ['Addresses that stay', 'a public profile’s pictures keep one address, so other servers can link to them for good.'],
         ],
       },
@@ -112,6 +113,7 @@ export const groups = [
         details: [
           ['Up to twenty images', 'in one post, with one caption and one audience.'],
           ['Alt text', 'a description of up to 2,000 characters for each image.'],
+          ['Focal points', 'whoever posts a photo taps where its subject is, and every crop of it keeps that in view; sent and read as Mastodon’s focal point.'],
           ['As mobiles take them', 'JPEG, PNG, WebP, HEIC and AVIF, kept as JPEG, or PNG where see-through.'],
           ['Nothing hidden in the file', 'each image is encoded afresh at six sizes, never enlarged, so only the picture and its colours are kept.'],
           ['True colours', 'the colour profile goes with every size, so a photo keeps the colours its mobile, tablet or digital camera gave it, Display P3 or Adobe RGB.'],
@@ -378,6 +380,7 @@ export const groups = [
         details: [
           ['The same for all', 'crawlers and people are sent the same page; nobody is told apart.'],
           ['Public only', 'a page is described only if its post and profile are public.'],
+          ['Cards of their own', 'a profile’s link shows its cover, its profile photo and its handle; a post’s shows its own picture, or its author’s.'],
           ['Handles on your domain', 'the fediverse finds @name@your-domain at the main address.'],
           ['Search engines', 'each profile chooses whether search engines may index it and its posts; nothing is hidden.'],
           ['RSS feeds', 'a profile’s, a hashtag’s, a location’s and a shared feed’s newest public posts, at their address and .rss; nothing counted.'],
