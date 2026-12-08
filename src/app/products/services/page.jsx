@@ -38,15 +38,33 @@ import WebOutlined from '@mui/icons-material/WebOutlined';
 import Link from '../../../components/Link';
 import PageHeader from '../../../components/PageHeader';
 import Section from '../../../components/Section';
+import { site } from '../../../data/site';
 import WhatRuns from '../../../components/diagrams/WhatRuns';
 import { BlueskyMark } from '../../../components/diagrams/marks';
 import { getSource } from '../../../lib/docs';
 import { backing, groups } from '../../../data/services';
 import rounder from '../../../lib/corners';
 
+const path = '/products/services/';
+const title = 'Anahita Services';
+const description = 'The server, one service at a time: what each does, and which a server may leave out.';
+// Its own card when shared: the title and the diagram of what runs, made
+// from the page itself at twice the size, so that the diagram is sharp.
+const card = {
+  url: '/images/og-services.png',
+  width: 2400,
+  height: 1260,
+  alt: 'Anahita Services: the diagram of what runs on one server',
+};
+
 export const metadata = {
-  title: 'Anahita Services',
-  description: 'The server, one service at a time: what each does, and which a server may leave out.',
+  title,
+  description,
+  alternates: { canonical: path },
+  // A page's own openGraph and twitter replace the site's whole, so the
+  // site's name is said again.
+  openGraph: { siteName: site.name, type: 'website', url: path, title, description, images: [card] },
+  twitter: { card: 'summary_large_image', title, description, images: [card.url] },
 };
 
 const icons = {
