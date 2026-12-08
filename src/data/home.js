@@ -1,6 +1,7 @@
 // The home page's words. The icons are named here and looked up in Icon.jsx.
 // A tile's text may be a list: words, and [icon, word] for a word with its
-// icon before it. A `wide` tile takes two columns, with `chips` under its text.
+// icon before it. A `wide` tile takes two columns, with `chips` under its text;
+// the last of an odd number of them takes the whole row.
 
 export const promises = [
   {
@@ -46,6 +47,20 @@ export const features = [
       'Channels',
       'Hashtags',
       'Locations',
+    ],
+  },
+  {
+    icon: 'collection',
+    title: 'Collections',
+    text: 'Posts gathered and put in order: a reading list, the best of a year, the work of a project. Curated from any post with Add to collection, kept a draft until it is published, and cited by each post it gathers.',
+    wide: true,
+    chips: [
+      'Notes',
+      'Articles',
+      'Photos',
+      'Videos',
+      'Sounds',
+      'Topics',
     ],
   },
   {

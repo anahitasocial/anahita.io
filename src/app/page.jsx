@@ -46,6 +46,11 @@ function TileText({ text }) {
   );
 }
 
+// The wide tiles go two to a row; the last of an odd number has the row to
+// itself, rather than half of it beside nothing.
+const wides = features.filter(({ wide }) => wide);
+const wideAlone = (title) => wides.length % 2 === 1 && wides[wides.length - 1].title === title;
+
 export default function Home() {
   // The ways to start lead to Anahita Services' docs once they are on the site.
   const servicesDocs = Boolean(getSource('services'));
@@ -177,7 +182,7 @@ export default function Home() {
       >
         <Grid container spacing={2}>
           {features.map(({ icon, title, text, wide, chips }) => (
-            <Grid key={title} size={wide ? { xs: 12, md: 6 } : { xs: 6, md: 3 }}>
+            <Grid key={title} size={wide ? { xs: 12, md: wideAlone(title) ? 12 : 6 } : { xs: 6, md: 3 }}>
               <Card sx={{ height: '100%' }}>
                 <CardContent>
                   <Icon name={icon} />
