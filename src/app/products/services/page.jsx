@@ -8,6 +8,7 @@ import AccountCircleOutlined from '@mui/icons-material/AccountCircleOutlined';
 import ArticleOutlined from '@mui/icons-material/ArticleOutlined';
 import BadgeOutlined from '@mui/icons-material/BadgeOutlined';
 import CleaningServicesOutlined from '@mui/icons-material/CleaningServicesOutlined';
+import CollectionsBookmarkOutlined from '@mui/icons-material/CollectionsBookmarkOutlined';
 import DownloadOutlined from '@mui/icons-material/DownloadOutlined';
 import DynamicFeedOutlined from '@mui/icons-material/DynamicFeedOutlined';
 import ExploreOutlined from '@mui/icons-material/ExploreOutlined';
@@ -53,6 +54,7 @@ const icons = {
   article: ArticleOutlined,
   badge: BadgeOutlined,
   bluesky: BlueskyMark,
+  collection: CollectionsBookmarkOutlined,
   database: StorageOutlined,
   download: DownloadOutlined,
   events: SwapHorizOutlined,
