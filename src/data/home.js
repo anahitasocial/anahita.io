@@ -52,7 +52,7 @@ export const features = [
   {
     icon: 'collection',
     title: 'Collections',
-    text: 'Posts gathered and put in order: a reading list, the best of a year, the work of a project. Curated from any post with Add to collection, kept a draft until it is published, and cited by each post it gathers.',
+    text: 'Posts gathered and put in order: a reading list, the best of a year, the work of a project. Collections, and timelines read down a line of dates, curated from any post or made from hashtags and locations, kept a draft until published, and kept from other servers as they are there.',
     wide: true,
     chips: [
       'Notes',
