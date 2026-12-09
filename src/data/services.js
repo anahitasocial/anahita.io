@@ -151,6 +151,7 @@ export const groups = [
           ['Up to 100 posts', 'notes, articles, photos, videos, sounds or topics, never replies, in the order its maker chooses.'],
           ['Seen as each post allows', 'a post in a collection shows only to those who could see it anyway, and the count says no more.'],
           ['Cited', 'each post lists the collections that gather it, and its author is told, and can take it out.'],
+          ['Narrowed and read in order', 'by their posts’ locations, hashtags and the people they name, without leaving the page, and one after another in the lightbox.'],
           ['On other servers', 'a public collection goes to the fediverse as an ordered collection, with a post that tells timelines of it.'],
         ],
       },
