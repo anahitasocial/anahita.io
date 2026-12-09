@@ -155,7 +155,7 @@ export const groups = [
           ['Seen as each post allows', 'a post in a collection shows only to those who could see it anyway, and the count says no more.'],
           ['Cited', 'each post lists the collections that gather it, and its author is told, and can take it out.'],
           ['Narrowed and read in order', 'by their posts’ locations, hashtags and the people they name, without leaving the page, and one after another in the lightbox.'],
-          ['On other servers', 'a public collection or timeline goes to the fediverse as an ordered collection, with a post that tells timelines of it; those of people followed here, on another Anahita or on Pixelfed, are kept as they are there.'],
+          ['On other servers', 'a public collection or timeline goes to the fediverse as an ordered collection, with a post that tells timelines of it; those of people followed here, on other servers, are kept as they are there.'],
         ],
       },
       {
