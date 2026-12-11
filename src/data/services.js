@@ -263,6 +263,7 @@ export const groups = [
         brings: 'The fediverse',
         details: [
           ['Both ways', 'follows, notes, photos, videos, articles, replies, likes and reposts, with Mastodon, Pixelfed, GoToSocial and others.'],
+          ['Groups', 'a group here goes on the fediverse when its admins put it there, and people on other servers follow it and post in it; a group on another server is followed and posted in from here, its moderators’ removals kept on both.'],
           ['Asked, not followed', 'somebody who approves their followers is asked, and the request waits for their yes, as on Mastodon; their profile is read again when it is opened and an hour old, so a change there shows here.'],
           ['Signed and checked', 'each person has their own signing keys, RSA and ML-DSA-44 (post-quantum), kept encrypted; every message in is checked against its sender, whichever kind of HTTP signature it carries.'],
           ['Delivered', 'sending is retried for two days, and what goes missing is found and sent again.'],

@@ -32,7 +32,7 @@ Mastodon and Pixelfed are also excellent projects, sustained by dedicated volunt
   {
     id: 'opt-in',
     question: 'Is federation on by default?',
-    answer: `No. Nobody is on the fediverse until they turn it on for themselves, and only public posts ever leave: followers-only and members-only posts, and everything on a server kept to its members, stay at home. Bluesky is the same, for whoever connects their own account. What reaches another server cannot be called back, so it is always a choice. Groups and events stay on the server.`,
+    answer: `No. Nobody is on the fediverse until they turn it on for themselves, and only public posts ever leave: followers-only and members-only posts, and everything on a server kept to its members, stay at home. Bluesky is the same, for whoever connects their own account. What reaches another server cannot be called back, so it is always a choice. A group is on the fediverse only when its admins put it there, and only while it is public; events stay on the server.`,
     diagram: 'federation',
   },
   {
