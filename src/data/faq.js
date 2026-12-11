@@ -7,7 +7,7 @@ export const questions = [
   {
     id: 'fediverse',
     question: 'What is the fediverse?',
-    answer: `Many independent social networks that talk to each other. Mastodon, Pixelfed, GoToSocial and thousands of other servers speak one language, ActivityPub, so somebody on one can follow, reply to and like somebody on another, as email works between providers. No company owns it.`,
+    answer: `Many independent social networks that talk to each other. Thousands of servers, running many kinds of software, speak one language, ActivityPub, so somebody on one can follow, reply to and like somebody on another, as email works between providers. No company owns it.`,
   },
   {
     id: 'instance',

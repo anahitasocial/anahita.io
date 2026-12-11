@@ -28,7 +28,7 @@ export const current = {
     ['The author decides', 'nothing is saved until they post, and a line beside Suggest says the words are a draft'],
     ['Where the photo goes', 'to the model the server chose; with a provider outside the server, the line says which'],
     ['Why first', 'the quickest to build, and it takes every step the later features take'],
-    ['How it fits', 'descriptions are already kept with each photo and carried to Mastodon and Bluesky'],
+    ['How it fits', 'descriptions are already kept with each photo and carried to the fediverse and Bluesky'],
   ],
 };
 

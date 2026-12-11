@@ -11,7 +11,7 @@ draft: false
 
 Earlier this week we wrote that [quotes written on Anahita reach Mastodon and Bluesky](/blog/quotes-everywhere/). Since then, we have changed our minds and refined the design: carrying quotes across networks automatically was a bad idea.
 
-When someone on Mastodon allows their post to be quoted, they agree to have it shared on the fediverse, but that doesn’t imply consent to share it automatically on other social networks. For example: they have not agreed to have their post carried to Bluesky, even though their post is public. The same is true the other way round. Consent given on one network isn’t consent for another.
+When someone on the fediverse allows their post to be quoted, they agree to have it shared on the fediverse, but that doesn’t imply consent to share it automatically on other social networks. For example: they have not agreed to have their post carried to Bluesky, even though their post is public. The same is true the other way round. Consent given on one network isn’t consent for another.
 
 ## Where a quote goes now
 

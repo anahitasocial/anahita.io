@@ -49,7 +49,7 @@ export default function Footer() {
             </MuiLink>
           ))}
           {/* Anahita's own profiles to follow: @anahita@banu.io on the fediverse
-              (rel="me", so Mastodon can verify the link), @anahita.io on Bluesky.
+              (rel="me", so fediverse servers can verify the link), @anahita.io on Bluesky.
               Side by side, after the links. */}
           <Box sx={{ display: 'flex', alignItems: 'center', ml: -1 }}>
             <IconButton

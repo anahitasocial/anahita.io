@@ -10,7 +10,7 @@ tags: [Fediverse, Atmosphere, ActivityPub, Atproto, SocialWeb]
 
 Hello everyone, you may be wondering what's happening to the old Anahita website, the social network powered by Anahita's PHP version. I have great news: 3 years ago, I decided to rewrite the Anahita codebase from the ground up as a microservices architecture in Go, with a new vision, an improved graph architecture at its core, and Fediverse readiness!
 
-That’s right … Anahita is now fluent in both ActivityPub and ATProtocol! Anahita can now work seamlessly with other websites, blogs, discussion forums, and social networks, such as Mastodon and the Bluesky.app social network. In addition, Anahita now provides a complete set of features that a modern social network delivers. 
+That’s right … Anahita is now fluent in both ActivityPub and ATProtocol! Anahita can now work seamlessly with other websites, blogs, discussion forums, and social networks, such as the ActivityPub servers of the fediverse and the Bluesky.app social network. In addition, Anahita now provides a complete set of features that a modern social network delivers. 
 
 All content from the old Anahita social network is now archived securely; I am soon launching a social network using the new Anahita services under the new domain [Banu.io](https://banu.io), for myself and my close friends only. Banu means a lady of high status, which, of course, is a reference to you-know-who!  
 

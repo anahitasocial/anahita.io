@@ -17,7 +17,7 @@ Any post on Anahita can include a warning, which can be a note, photo, video, ar
 
 The warning goes with the post wherever it’s sent.
 
-On Mastodon and the rest of the fediverse, a post’s pictures are blurred and its words shown; a post of words alone is shown behind its warning.
+On the fediverse, a post’s pictures are blurred and its words shown; a post of words alone is shown behind its warning.
 
 On Bluesky, it carries the matching label, so its pictures are blurred for people who asked to be warned.  Warnings come in from both networks too: a post from elsewhere keeps its pictures, behind its warning.
 

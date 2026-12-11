@@ -7,7 +7,7 @@ import ReplyOutlined from '@mui/icons-material/ReplyOutlined';
 import { Caption, Diagram, DiagramIcon, color } from './parts';
 
 const label =
-  'A small part of the graph. Nodes: Ana, a person; the Physics club, a group; a note; the Open day, an event; and a reply from mastodon.social. Edges: Ana follows the club, wrote the note and is going to the Open day; the note was posted in the club; the reply from elsewhere replies to the note.';
+  'A small part of the graph. Nodes: Ana, a person; the Physics club, a group; a note; the Open day, an event; and a reply from social.example, another server. Edges: Ana follows the club, wrote the note and is going to the Open day; the note was posted in the club; the reply from elsewhere replies to the note.';
 
 // A node: a circle with its icon, its name and kind beneath it, or above it
 // (`above`) where its edges leave downward.
@@ -95,7 +95,7 @@ const kinds = {
   club: { icon: GroupsOutlined, title: 'Physics club', kind: 'a group', above: true },
   note: { icon: NotesOutlined, title: 'A note', kind: 'a post' },
   day: { icon: EventOutlined, title: 'Open day', kind: 'an event' },
-  reply: { icon: ReplyOutlined, title: 'A reply', kind: 'from mastodon.social' },
+  reply: { icon: ReplyOutlined, title: 'A reply', kind: 'from social.example' },
 };
 
 const place = (positions) =>
