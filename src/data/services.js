@@ -43,7 +43,7 @@ export const groups = [
         details: [
           ['People', 'a profile at a username, made when somebody signs up.', ['fediverse', 'bluesky']],
           ['Groups', 'made by members, with admins and followers, and who may see each chosen as it is made; a group can host events.', ['fediverse']],
-          ['Events', 'a start and an end in their own time zone, how many may go, and where to join online; going or maybe, calling it off, and a calendar file. What is on, soonest first, for anybody each is open to.'],
+          ['Events', 'a start and an end in their own time zone, how many may go, and where to join online; going or maybe, calling it off, and a calendar file. What is on, soonest first, for anybody each is open to.', ['fediverse', 'bluesky']],
           ['Channels', 'an organization or a project posting as itself: its admins write for it, and only they post on it; private as a group may be, hosting events, and reading a website’s feed if it has one.', ['fediverse', 'bluesky']],
           ['Every kind', 'a profile photo and a cover photo, followers, invitations, who may see and do what, and the same life from enabled to archived to deleted.'],
         ],
@@ -266,6 +266,7 @@ export const groups = [
         details: [
           ['Both ways', 'follows, notes, photos, videos, articles, replies, likes and reposts, with ActivityPub servers across the fediverse.', ['fediverse']],
           ['Groups', 'a group here goes on the fediverse when its admins put it there, and people on other servers follow it and post in it; a group on another server is followed and posted in from here, its moderators’ removals kept on both.'],
+          ['Events', 'an event anybody may see goes out with its host, and people on other servers answer it going or maybe; one sent by somebody followed here is kept, listed and answered from here. Where it is held stays here.'],
           ['Asked, not followed', 'somebody who approves their followers is asked, and the request waits for their yes, as elsewhere on the fediverse; their profile is read again when it is opened and an hour old, so a change there shows here.'],
           ['Signed and checked', 'each person has their own signing keys, RSA and ML-DSA-44 (post-quantum), kept encrypted; every message in is checked against its sender, whichever kind of HTTP signature it carries.'],
           ['Delivered', 'sending is retried for two days, and what goes missing is found and sent again.'],
@@ -290,6 +291,7 @@ export const groups = [
           ['Refused by DID', 'a Bluesky account the server refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
           ['Bring your follows', 'follow here the people you already follow on Bluesky.'],
           ['Videos as videos', 'videos and sounds up to ten minutes go as Bluesky’s own videos, through its video service.'],
+          ['Events', 'an event anybody may see is written to its host’s connected account as a calendar record, with a post leading to it; answers from apps that write calendar records come back here.'],
         ],
       },
       {
