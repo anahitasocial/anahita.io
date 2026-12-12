@@ -9,6 +9,7 @@ import Icon from '../../components/Icon';
 import Link from '../../components/Link';
 import { groupIcons } from '../../data/docs';
 import WrittenBy from '../../components/WrittenBy';
+import NetworkMarks, { NetworkLegend } from '../../components/NetworkMarks';
 import { getApi } from '../../lib/api';
 
 export const metadata = {
@@ -46,6 +47,8 @@ export default function Api() {
         </MuiLink>
         .
       </Typography>
+      {/* What the marks beside each part below mean. */}
+      <NetworkLegend sx={{ mt: 3 }} />
 
       <Grid container spacing={2} sx={{ mt: 4 }}>
         {basics.map(({ title, text, href }) => (
@@ -78,11 +81,12 @@ export default function Api() {
                   </Typography>
                 </Box>
                 <Box component="ul" sx={{ listStyle: 'none', p: 0, m: 0, mt: 1 }}>
-                  {services.map(({ slug, title, routes }) => (
+                  {services.map(({ slug, title, routes, federated }) => (
                     <Box key={slug} component="li" sx={{ display: 'flex', alignItems: 'baseline', gap: 1, py: 0.5 }}>
                       <MuiLink component={Link} href={`/api/${slug}/`} variant="body2" underline="hover">
                         {title}
                       </MuiLink>
+                      <NetworkMarks networks={federated || []} size={16} sx={{ alignSelf: 'center' }} />
                       <Typography variant="caption" color="text.secondary">
                         {routes.length}
                       </Typography>

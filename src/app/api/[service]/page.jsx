@@ -6,6 +6,7 @@ import ApiRoute from '../../../components/ApiRoute';
 import { Words } from '../../../components/ApiFields';
 import Link from '../../../components/Link';
 import WrittenBy from '../../../components/WrittenBy';
+import { FederatedLine } from '../../../components/NetworkMarks';
 import { getService, getServicePage, getServices } from '../../../lib/api';
 
 export const dynamicParams = false;
@@ -44,9 +45,11 @@ export default async function Service({ params }) {
         <Typography variant="h1" sx={{ mt: 1, mb: 1, fontSize: { xs: '2rem', md: '2.3rem' } }}>
           {page.title}
         </Typography>
-        <Typography variant="body2" color="text.secondary" component="p" sx={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', mb: 3 }}>
+        <Typography variant="body2" color="text.secondary" component="p" sx={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', mb: page.federated ? 2 : 3 }}>
           {page.name}
         </Typography>
+        {/* Where what its routes make goes, before the routes. */}
+        <FederatedLine networks={page.federated} sx={{ mb: 3 }} />
         <Words html={page.about} sx={{ typography: 'body1', color: 'text.primary', '& p + p': { mt: 2 } }} />
       </Box>
       {own.map((route) => (

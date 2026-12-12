@@ -41,6 +41,7 @@ import Section from '../../../components/Section';
 import { site } from '../../../data/site';
 import WhatRuns from '../../../components/diagrams/WhatRuns';
 import { BlueskyMark } from '../../../components/diagrams/marks';
+import NetworkMarks, { NetworkLegend } from '../../../components/NetworkMarks';
 import { getSource } from '../../../lib/docs';
 import { backing, groups } from '../../../data/services';
 import rounder from '../../../lib/corners';
@@ -131,6 +132,7 @@ function ServiceIcon({ name }) {
 // then what it does that is worth knowing, each lead above its sentence.
 // Alone in its row (alone in its group, or the last of an odd number), a
 // card is `wide`: the full width, with its details in two columns.
+// Where what it makes goes, beside each detail that goes beyond this server.
 function ServiceCard({ name, icon, text, details = [], optional, href, wide }) {
   return (
     <Card sx={{ height: '100%', p: { xs: 2.5, md: 3 } }}>
@@ -161,10 +163,11 @@ function ServiceCard({ name, icon, text, details = [], optional, href, wide }) {
           component="dl"
           sx={{ m: 0, mt: 2.5, display: 'grid', gap: 2, columnGap: 4, gridTemplateColumns: wide ? { md: '1fr 1fr' } : undefined }}
         >
-          {details.map(([lead, line]) => (
+          {details.map(([lead, line, networks = []]) => (
             <Box key={lead}>
-              <Typography component="dt" variant="body2" sx={{ fontWeight: 500 }}>
+              <Typography component="dt" variant="body2" sx={{ fontWeight: 500, display: 'flex', alignItems: 'center', gap: 1 }}>
                 {lead}
+                <NetworkMarks networks={networks} size={16} />
               </Typography>
               <Typography component="dd" variant="body2" color="text.secondary" sx={{ m: 0 }}>
                 {line.charAt(0).toUpperCase() + line.slice(1)}
@@ -187,7 +190,10 @@ export default function Services() {
         parent={{ href: '/products/', label: 'Products' }}
         title="Anahita Services"
         subtitle="The server, one service at a time. Each does one thing, all are reached through one gateway, and the optional ones can be left out."
-      />
+      >
+        {/* What the marks on the cards below mean, before anything else. */}
+        <NetworkLegend sx={{ mt: 3 }} />
+      </PageHeader>
       {/* What runs, and what a server may leave out: the dashed ones. */}
       <Section>
         <WhatRuns />

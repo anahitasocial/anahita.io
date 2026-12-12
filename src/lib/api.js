@@ -56,6 +56,9 @@ export function getApi() {
   // A section of a service (actor-service's people, groups, events…): which
   // service, and what it says of itself.
   const sections = Object.fromEntries((all.tags || []).filter((tag) => tag['x-service']).map((tag) => [tag.name, tag]));
+  // Where what each part makes goes: its networks, none for what stays on
+  // this server, null where the reference does not say (before v1.15.1).
+  const federated = Object.fromEntries((all.tags || []).map((tag) => [tag.name, tag['x-federated'] ?? null]));
 
   const routes = {};
   for (const [route, item] of Object.entries(all.paths || {})) {
@@ -76,6 +79,7 @@ export function getApi() {
       slug: slugOf(name),
       title: titles[name] || name,
       about: sections[name] ? sections[name]['x-about'] || '' : read(`${name}.json`)?.info?.description || '',
+      federated: federated[name] ?? null,
       // A kind's own routes first, then those every kind has, which a
       // section of their own explains (x-shared).
       routes: [...(routes[name] || [])].sort((a, b) => Number(Boolean(a.op['x-shared'])) - Number(Boolean(b.op['x-shared']))).map(({ method, path: route, op }) => ({

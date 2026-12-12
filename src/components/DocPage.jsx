@@ -9,6 +9,7 @@ import Prose from './Prose';
 import Link from './Link';
 import WrittenBy from './WrittenBy';
 import { groupIcons } from '../data/docs';
+import { FederatedLine } from './NetworkMarks';
 import rounder from '../lib/corners';
 
 // A docs overview's groups of pages, as cards: each group's name, its icon,
@@ -102,6 +103,8 @@ export default function DocPage({ doc, eyebrow, title: heading, groups = [], nei
         <Typography variant="h1" sx={{ mt: 1, mb: 4, fontSize: { xs: '2rem', md: '2.3rem' } }}>
           {title}
         </Typography>
+        {/* Where what the page describes goes, before anything else. */}
+        {doc.federated && <FederatedLine {...doc.federated} sx={{ mt: -2, mb: 4 }} />}
         <Prose html={html} />
         <Groups groups={groups.map((group) => ({ ...group, pages: group.pages.map((page) => ({ ...page, href: `/docs/${source.key}/${page.slug}/` })) }))} />
         <Neighbours previous={neighbours.previous} next={neighbours.next} />

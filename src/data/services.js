@@ -1,11 +1,13 @@
 // Anahita Services, one by one, from anahita-services' docs/architecture.md
 // ("Services"). `doc` is the page of its docs that describes it; `optional`
 // marks what a server may leave out, and `brings` what it is left out
-// with, as the diagram at the top of the Services page says it; `icon` is named in
-// src/app/products/services/page.jsx. `details` are what each does that is
-// worth knowing, only what is built, each checked against the service's
-// docs and code (2026-10-24; muting, moving and imports 2026-11-08). A new
-// claim is checked the same way first.
+// with, as the diagram at the top of the Services page says it; `icon` is
+// named in src/app/products/services/page.jsx. `details` are what each does
+// that is worth knowing, each a lead, a line and, where it goes beyond this
+// server, its networks, as the API reference says them (x-federated): only
+// what is built, each checked against the service's docs and code
+// (2026-10-24; muting, moving and imports 2026-11-08; networks 2026-12-11).
+// A new claim is checked the same way first.
 
 export const groups = [
   {
@@ -39,10 +41,10 @@ export const groups = [
         icon: 'badge',
         text: 'Every kind of profile, in one service.',
         details: [
-          ['People', 'a profile at a username, made when somebody signs up.'],
-          ['Groups', 'made by members, with admins and followers, and who may see each chosen as it is made; a group can host events.'],
+          ['People', 'a profile at a username, made when somebody signs up.', ['fediverse', 'bluesky']],
+          ['Groups', 'made by members, with admins and followers, and who may see each chosen as it is made; a group can host events.', ['fediverse']],
           ['Events', 'a start and an end in their own time zone, how many may go, and where to join online; going or maybe, calling it off, and a calendar file. What is on, soonest first, for anybody each is open to.'],
-          ['Channels', 'an organization or a project posting as itself: its admins write for it, and only they post on it; private as a group may be, hosting events, and reading a website’s feed if it has one.'],
+          ['Channels', 'an organization or a project posting as itself: its admins write for it, and only they post on it; private as a group may be, hosting events, and reading a website’s feed if it has one.', ['fediverse', 'bluesky']],
           ['Every kind', 'a profile photo and a cover photo, followers, invitations, who may see and do what, and the same life from enabled to archived to deleted.'],
         ],
       },
@@ -54,7 +56,7 @@ export const groups = [
         details: [
           ['Follow requests', 'a profile can ask to approve its followers, and shows strangers only its name and picture.'],
           ['Invitations', 'up to 50 followers invited to a group or event at once; unanswered ones lapse after 30 days.'],
-          ['Blocks that hold', 'a block ends follows both ways, and is sent on to the fediverse.'],
+          ['Blocks that hold', 'a block ends follows both ways, and is sent on to the fediverse.', ['fediverse']],
           ['Mutes', 'somebody’s posts, replies and, if you choose, notifications kept out of your sight, for a day, a week, a month or until unmuted; they are not told.'],
           ['Each person’s say', 'who may mention them, and who may tag them in photos, or approve each first.'],
           ['Group rules', 'a group or event with rules is followed only once each rule is agreed to.'],
@@ -67,7 +69,7 @@ export const groups = [
         details: [
           ['Safe images', 'each upload is judged by its bytes, turned upright and encoded afresh; nothing is kept as it arrived.'],
           ['Placed by hand', 'a cover is dragged up or down into place over its band, and a profile photo’s subject marked, so every crop keeps them in view.'],
-          ['Addresses that stay', 'a public profile’s pictures keep one address, so other servers can link to them for good.'],
+          ['Addresses that stay', 'a public profile’s pictures keep one address, so other servers can link to them for good.', ['fediverse']],
         ],
       },
       {
@@ -93,13 +95,13 @@ export const groups = [
         text: 'Notes, articles and topics.',
         doc: 'post-language',
         details: [
-          ['Short posts', '500 characters, as on most of the fediverse, a link counted as 23, and 300, Bluesky’s own, for one that goes there; longer writing is a thread, an article or a topic.'],
+          ['Short posts', '500 characters, as on most of the fediverse, a link counted as 23, and 300, Bluesky’s own, for one that goes there; longer writing is a thread, an article or a topic.', ['fediverse', 'bluesky']],
           ['Drafts', 'articles and topics can be kept as drafts and published when ready.'],
           ['Embeds and citations', 'an address on a line of its own shows the post or a card for the page; the posts that cite or quote a post are listed under it as “Cited by”.'],
           ['Quotes by consent', 'authors choose who may quote them, and can take their post out of any quote.'],
           ['Who may reply', 'anyone, nobody, followers, people they follow or people mentioned; and replies can be hidden.'],
           ['Private saves', 'what somebody saves is seen by them alone: nothing is counted, and the author is never told.'],
-          ['Content warnings', 'any post can carry one, given by its author or by the administrators, and it goes with the post to federated servers; each reader chooses, kind by kind, to show it, be warned or hide it.'],
+          ['Content warnings', 'any post can carry one, given by its author or by the administrators, and it goes with the post to federated servers; each reader chooses, kind by kind, to show it, be warned or hide it.', ['fediverse', 'bluesky']],
           ['Made with AI', 'a mark for pictures and video made or changed by AI, chosen for the author when the file says so; shown under the post, not over it.'],
         ],
       },
@@ -111,9 +113,9 @@ export const groups = [
         optional: true,
         brings: 'Photo posts',
         details: [
-          ['Up to twenty images', 'in one post, with one caption and one audience.'],
+          ['Up to twenty images', 'in one post, with one caption and one audience.', ['fediverse', 'bluesky']],
           ['Alt text', 'a description of up to 2,000 characters for each image.'],
-          ['Focal points', 'whoever posts a photo taps where its subject is, and every crop of it keeps that in view; sent and read as the fediverse’s focal point.'],
+          ['Focal points', 'whoever posts a photo taps where its subject is, and every crop of it keeps that in view; sent and read as the fediverse’s focal point.', ['fediverse']],
           ['As mobiles take them', 'JPEG, PNG, WebP, HEIC and AVIF, kept as JPEG, or PNG where see-through.'],
           ['Nothing hidden in the file', 'each image is encoded afresh at six sizes, never enlarged, so only the picture and its colours are kept.'],
           ['True colours', 'the colour profile goes with every size, so a photo keeps the colours its mobile, tablet or digital camera gave it, Display P3 or Adobe RGB.'],
@@ -134,7 +136,7 @@ export const groups = [
           ['Nothing hidden in the file', 'every file shown is encoded afresh, and the original is deleted.'],
           ['GIFs as loops', 'animated GIFs become silent looping videos, a fraction of the size.'],
           ['Sounds', 'MP3, M4A, Ogg, Opus, WAV or FLAC, up to an hour, posted as a sound with its cover; or recorded in the page, where the server allows it. Brought to an even loudness, with a cover chosen as it is posted, or the author’s photo.'],
-          ['Sounds elsewhere', 'fediverse servers play the sound themselves, its cover beside it; Bluesky, which takes no sound, plays it as a video, its cover still.'],
+          ['Sounds elsewhere', 'fediverse servers play the sound themselves, its cover beside it; Bluesky, which takes no sound, plays it as a video, its cover still.', ['fediverse', 'bluesky']],
           ['Videos from elsewhere', 'a video from another server is copied here the first time it is played, and plays from this server.'],
           ['Checked on every play', 'each play checks again that the viewer may see the post.'],
         ],
@@ -148,14 +150,14 @@ export const groups = [
         brings: 'Collections and timelines',
         details: [
           ['Curated where posts are found', 'Add to collection or Add to timeline on any post, not the composer; a new one is a draft, seen by its maker alone and sent nowhere, until Publish.'],
-          ['Timelines', 'posts down a line of dates, each with its date as precise as it is known, a year to a minute, and a caption, as a gallery’s wall card.'],
+          ['Timelines', 'posts down a line of dates, each with its date as precise as it is known, a year to a minute, and a caption, as a gallery’s wall card.', ['fediverse']],
           ['Auto-generated', 'a timeline gathered from hashtags and locations, of the kinds chosen, posted between a start and an end, by the custom feeds’ own terms.'],
           ['Asked, then approved', 'a profile may let its followers ask to add a post; nothing goes in until whoever looks after it approves.'],
           ['Up to 100 posts', 'notes, articles, photos, videos, sounds or topics, never replies, in the order its maker chooses.'],
           ['Seen as each post allows', 'a post in a collection shows only to those who could see it anyway, and the count says no more.'],
           ['Cited', 'each post lists the collections that gather it, and its author is told, and can take it out.'],
           ['Narrowed and read in order', 'by their posts’ locations, hashtags and the people they name, without leaving the page, and one after another in the lightbox.'],
-          ['On other servers', 'a public collection or timeline goes to the fediverse as an ordered collection, with a post that tells timelines of it; those of people followed here, on other servers, are kept as they are there.'],
+          ['On other servers', 'a public collection goes to the fediverse as an ordered collection and to Bluesky as a post that leads to it; a timeline goes to the fediverse, with a post that tells timelines of it; those of people followed here, on other servers, are kept as they are there.', ['fediverse', 'bluesky']],
         ],
       },
       {
@@ -177,7 +179,7 @@ export const groups = [
         details: [
           ['Open maps', 'addresses found with OpenStreetMap’s Photon and Nominatim, which can be run yourself.'],
           ['The operator decides', 'who may add a location: administrators, anyone signed in, or super administrators.'],
-          ['Understood elsewhere', 'up to five per post, sent to other servers in the form Pixelfed reads.'],
+          ['Understood elsewhere', 'up to five per post, sent to other servers in the form Pixelfed reads.', ['fediverse']],
           ['Nearby and trending', 'locations within a distance of a point, and those used most lately.'],
         ],
       },
@@ -188,7 +190,7 @@ export const groups = [
         details: [
           ['With permissions', 'each profile chooses who may like what it posts: followers by default.'],
           ['Lists that respect privacy', 'who liked a post shows only the people its reader may see.'],
-          ['Across networks', 'likes cross to and from other servers.'],
+          ['Across networks', 'likes cross to and from other servers.', ['fediverse', 'bluesky']],
         ],
       },
     ],
@@ -262,7 +264,7 @@ export const groups = [
         optional: true,
         brings: 'The fediverse',
         details: [
-          ['Both ways', 'follows, notes, photos, videos, articles, replies, likes and reposts, with ActivityPub servers across the fediverse.'],
+          ['Both ways', 'follows, notes, photos, videos, articles, replies, likes and reposts, with ActivityPub servers across the fediverse.', ['fediverse']],
           ['Groups', 'a group here goes on the fediverse when its admins put it there, and people on other servers follow it and post in it; a group on another server is followed and posted in from here, its moderators’ removals kept on both.'],
           ['Asked, not followed', 'somebody who approves their followers is asked, and the request waits for their yes, as elsewhere on the fediverse; their profile is read again when it is opened and an hour old, so a change there shows here.'],
           ['Signed and checked', 'each person has their own signing keys, RSA and ML-DSA-44 (post-quantum), kept encrypted; every message in is checked against its sender, whichever kind of HTTP signature it carries.'],
@@ -283,7 +285,7 @@ export const groups = [
         brings: 'Bluesky and the Atmosphere',
         details: [
           ['For everyone', 'anybody can follow Bluesky profiles from here, without a Bluesky account.'],
-          ['Post as yourself', 'connect your Bluesky account to post, reply, like, repost and follow there.'],
+          ['Post as yourself', 'connect your Bluesky account to post, reply, like, repost and follow there.', ['bluesky']],
           ['Password never kept', 'the app password is traded once for a token, which is kept encrypted.'],
           ['Refused by DID', 'a Bluesky account the server refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
           ['Bring your follows', 'follow here the people you already follow on Bluesky.'],
@@ -298,7 +300,7 @@ export const groups = [
         optional: true,
         brings: 'Channels’ feeds',
         details: [
-          ['Any feed', 'RSS, Atom or JSON Feed, from WordPress, a static site or a podcast; followed here and from the fediverse.'],
+          ['Any feed', 'RSS, Atom or JSON Feed, from WordPress, a static site or a podcast; followed here and from the fediverse.', ['fediverse']],
           ['Proven domains', 'a DNS record or a file on the site, checked again every day.'],
           ['Polite', 'feeds are read every 30 minutes, or at once through WebSub, and less often when they fail.'],
           ['In its settings', 'connected and disconnected by the channel’s admins, one feed a channel; what it brought stays.'],

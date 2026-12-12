@@ -17,6 +17,7 @@ import { toString } from 'mdast-util-to-string';
 import GithubSlugger from 'github-slugger';
 import { docSources } from '../data/docSources.mjs';
 import { apiHref } from './api';
+import { takeFederated } from './networks';
 import { site } from '../data/site';
 
 const folder = path.join(process.cwd(), '.docs-src');
@@ -124,7 +125,11 @@ export async function getDoc(key, slug) {
   if (markdown === null) return null;
   const source = getSource(key);
   // A page's own contents list repeats "On this page" beside it.
-  const { title, body } = split(withoutSections(markdown, slug === 'README' ? undefined : ['Contents']));
+  const parts = split(withoutSections(markdown, slug === 'README' ? undefined : ['Contents']));
+  const { title } = parts;
+  // Where the page's subject goes, under its title with the networks'
+  // marks, not as its first paragraph.
+  const { federated, body } = takeFederated(parts.body);
   const headings = [];
   const html = String(
     await unified()
@@ -140,7 +145,7 @@ export async function getDoc(key, slug) {
       .use(rehypeStringify)
       .process(body),
   );
-  return { title, html, headings, source };
+  return { title, html, headings, source, federated };
 }
 
 // A part of a repository's CHANGELOG.md as HTML, its links leading where
