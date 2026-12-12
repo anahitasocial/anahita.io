@@ -207,7 +207,7 @@ export const groups = [
           ['Near me', 'posts within 1 to 500 km, with the reader’s position never kept.'],
           ['Never wider', 'a shared feed shows each reader only what they could already see.'],
           ['Share, copy, pin', 'feeds can be shared, found, copied and kept on the home page.'],
-          ['Every feed to browse', 'the Feeds page lists every feed a reader may see, newest first and never ranked.'],
+          ['On each profile', 'a person’s Feeds tab lists the feeds they made, newest first and never ranked.'],
           ['This server’s timeline', 'a feed of everyone, posted on this server, needs nothing else; shared, it is its public timeline.'],
           ['Readable addresses', 'a feed is at /feeds/12-arts-design, its name after its number.'],
           ['Threads in lists', 'a post its writer went on under shows the next note and how many there are.'],
