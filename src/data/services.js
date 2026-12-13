@@ -237,7 +237,7 @@ export const groups = [
         details: [
           ['Reasons, not a model', 'worked out from the graph by written rules, and shown with their reasons.'],
           ['Related posts', 'beside a post, those collected or cited with it, or with its rare hashtags or location; on a profile, similar people, groups, events or channels.'],
-          ['In each person’s hands', 'weights for each reason, “Not interested”, and not being suggested at all.'],
+          ['In each person’s hands', 'weights for each reason, for suggestions and for related posts, “Not interested”, and not being suggested at all.'],
           ['Replaceable', 'leave it out, or run another service that answers the same way.'],
         ],
       },
