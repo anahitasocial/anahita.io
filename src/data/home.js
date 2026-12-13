@@ -32,7 +32,7 @@ export const features = [
   { icon: 'visibility', title: 'Audiences', text: 'Choose who sees each post: public, signed-in people, followers, people you follow, mutuals, or only you.' },
   { icon: 'feed', title: 'Chronological feeds', text: 'Including the ones people make for themselves, from profiles, hashtags, words and locations.' },
   { icon: 'search', title: 'Search', text: 'Results ranked by the graph and fine-tuned by each person.' },
-  { icon: 'explore', title: 'Recommendations', text: 'Who to follow, worked out from the graph, each with its reason.' },
+  { icon: 'explore', title: 'Recommendations', text: 'Who to follow, and posts related to the one you read, worked out from the graph, each with its reason.' },
   { icon: 'notifications', title: 'Notifications', text: 'Grouped, answered in place, and never emailed.' },
   {
     icon: 'travel_explore',

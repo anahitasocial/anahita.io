@@ -46,6 +46,7 @@ export const groups = [
           ['Events', 'a start and an end in their own time zone, how many may go, and where to join online; going or maybe, calling it off, and a calendar file. What is on, soonest first, for anybody each is open to.', ['fediverse', 'bluesky']],
           ['Channels', 'an organization or a project posting as itself: its admins write for it, and only they post on it; private as a group may be, hosting events, and reading a website’s feed if it has one.', ['fediverse', 'bluesky']],
           ['Every kind', 'a profile photo and a cover photo, followers, invitations, who may see and do what, and the same life from enabled to archived to deleted.'],
+          ['Word filters', 'each person’s own words and phrases that fold, blur or hide the posts they read, in the places they choose, until a date they set; nobody is told.'],
         ],
       },
       {
@@ -229,12 +230,13 @@ export const groups = [
       {
         name: 'recommendation-service',
         icon: 'explore',
-        text: 'Recommendations of who to follow.',
+        text: 'Recommendations of who to follow, and related posts.',
         doc: 'recommendations',
         optional: true,
         brings: 'Who to follow',
         details: [
           ['Reasons, not a model', 'worked out from the graph by written rules, and shown with their reasons.'],
+          ['Related posts', 'beside a post, those collected or cited with it, or with its rare hashtags or location; on a profile, similar people, groups, events or channels.'],
           ['In each person’s hands', 'weights for each reason, “Not interested”, and not being suggested at all.'],
           ['Replaceable', 'leave it out, or run another service that answers the same way.'],
         ],
@@ -289,7 +291,7 @@ export const groups = [
           ['Post as yourself', 'connect your Bluesky account to post, reply, like, repost and follow there.', ['bluesky']],
           ['Password never kept', 'the app password is traded once for a token, which is kept encrypted.'],
           ['Refused by DID', 'a Bluesky account the server refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
-          ['Bring your follows', 'follow here the people you already follow on Bluesky.'],
+          ['Bring your follows', 'follow here the people you already follow on Bluesky, and bring here the people who follow you there, the most recent thousand by default.'],
           ['Videos as videos', 'videos and sounds up to ten minutes go as Bluesky’s own videos, through its video service.'],
           ['Events', 'an event anybody may see is written to its host’s connected account as a calendar record, with a post leading to it; answers from apps that write calendar records come back here.'],
         ],
