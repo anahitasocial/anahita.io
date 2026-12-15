@@ -267,6 +267,8 @@ export const groups = [
         brings: 'The fediverse',
         details: [
           ['Both ways', 'follows, notes, photos, videos, articles, replies, likes and reposts, with ActivityPub servers across the fediverse.', ['fediverse']],
+          ['Whole threads', 'a thread that began on another server is read from there when it is opened, everybody’s replies with it.'],
+          ['Before you follow', 'a profile nobody here follows shows its three latest posts when it is opened; what somebody reposted comes with their recent posts when they are first followed.'],
           ['Groups', 'a group here goes on the fediverse when its admins put it there, and people on other servers follow it and post in it; a group on another server is followed and posted in from here, its moderators’ removals kept on both.'],
           ['Events', 'an event anybody may see goes out with its host, and people on other servers answer it going or maybe; one sent by somebody followed here is kept, listed and answered from here. Where it is held stays here.'],
           ['Asked, not followed', 'somebody who approves their followers is asked, and the request waits for their yes, as elsewhere on the fediverse; their profile is read again when it is opened and an hour old, so a change there shows here.'],
@@ -288,6 +290,8 @@ export const groups = [
         brings: 'Bluesky and the Atmosphere',
         details: [
           ['For everyone', 'anybody can follow Bluesky profiles from here, without a Bluesky account.'],
+          ['Whole threads', 'a thread from Bluesky is read whole when it is opened, everybody’s replies with it.'],
+          ['Before you follow', 'a profile nobody here follows shows its three latest posts when it is opened; what somebody reposted comes with their recent posts when they are first followed.'],
           ['Post as yourself', 'connect your Bluesky account to post, reply, like, repost and follow there.', ['bluesky']],
           ['Password never kept', 'the app password is traded once for a token, which is kept encrypted.'],
           ['Refused by DID', 'a Bluesky account the server refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
