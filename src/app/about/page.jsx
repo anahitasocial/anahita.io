@@ -30,7 +30,7 @@ export default async function About() {
   const story = await toHtml(fs.readFileSync(path.join(process.cwd(), 'content/history.md'), 'utf8'));
   // Who wrote what on this site, in Rastin's words (2026-10-27).
   const aiUsage = await toHtml(
-    "Much of the API and documentation on this website is written by Claude, based on code and material Rastin Mehr has written over the past 15+ years about Anahita's design philosophy and system architecture. Rastin personally reviews all the documentation before publishing. All the content on the About and Blog pages is written by Rastin Mehr and proofread by Grammarly and macOS writing tools.",
+    "Much of the API and documentation on this website is written by Claude Code, based on code and material Rastin Mehr has written over the past 15+ years about Anahita's design philosophy and system architecture. Rastin personally reviews all the documentation before publishing. All the content on the About and Blog pages is written by Rastin Mehr and proofread by Grammarly and macOS writing tools.",
   );
 
   return (
