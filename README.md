@@ -19,7 +19,13 @@ Being built. The plan and its progress are in
 
 ## Anahita
 
-Anahita is an open-source social network designed for schools, newsrooms, libraries, research groups, and non-profits.  It offers a platform free from the control of tech oligarchs.  Anahita natively supports ActivityPub and the AT Protocol, providing a chronological default feed without any tracking.  Users can create groups, events, articles, and customize their feeds.
+A federated social networking platform & framework that connects to the
+fediverse and Bluesky. Anahita is bilingual, fluent in both ActivityPub and the
+AT Protocol, and delivers a seamless social networking experience across both
+networks, with consent built in: each person chooses whether their profile
+federates. Its architecture is a graph of nodes and edges, implemented as Go
+microservices for building social networks of every kind, with recipes to get
+you started.
 
 | Repository | What it is |
 | --- | --- |

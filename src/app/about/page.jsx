@@ -12,7 +12,7 @@ import { toHtml } from '../../lib/markdown';
 
 export const metadata = {
   title: 'About',
-  description: 'Who makes Anahita, who writes this site, and where it came from.',
+  description: 'What Anahita is, who makes it, who writes this site, and where it came from.',
 };
 
 const formatDate = (date, options) =>
@@ -24,8 +24,12 @@ const tiltOf = (index) => [-2.2, 1.6, -1.2, 2.4, -1.8, 1.1][index % 6];
 export default async function About() {
   // Newest at the top, as a story read back from today.
   const timeline = [...milestones].reverse();
+  // What Anahita is, in Rastin's words (2026-12-15), as on FediDB; then who
+  // makes it.
   const who = await toHtml(
-    `Anahita is an open-source project of [rmd studio](${site.rmdStudio}), founded by Rastin Mehr, its core architect, and made in Vancouver, Canada.`,
+    `A federated social networking platform & framework that connects to the fediverse and Bluesky. Anahita is bilingual, fluent in both ActivityPub and the AT Protocol, and delivers a seamless social networking experience across both networks, with consent built in: each person chooses whether their profile federates. Its architecture is a graph of nodes and edges, implemented as Go microservices for building social networks of every kind, with recipes to get you started.
+
+Anahita is an open-source project of [rmd studio](${site.rmdStudio}), founded by Rastin Mehr, its core architect, and made in Vancouver, Canada.`,
   );
   const story = await toHtml(fs.readFileSync(path.join(process.cwd(), 'content/history.md'), 'utf8'));
   // Who wrote what on this site, in Rastin's words (2026-10-27).
@@ -35,7 +39,7 @@ export default async function About() {
 
   return (
     <>
-      <PageHeader title="About" subtitle="Who makes Anahita, who writes this site, and where it came from." />
+      <PageHeader title="About" subtitle="What Anahita is, who makes it, who writes this site, and where it came from." />
       <Container sx={{ pt: { xs: 6, md: 8 } }}>
         <Prose html={who} />
         <Typography id="history" variant="h2" component="h2" sx={{ mt: { xs: 6, md: 8 }, mb: 2, scrollMarginTop: 88 }}>
