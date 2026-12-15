@@ -122,8 +122,8 @@ Sources:
 
 ## Who writes what
 
-1. Claude: the frame, and the technical pages (Products, Docs, FAQ).
-2. The user: About, History and the other marketing pages. Claude's drafts
+1. Claude Code: the frame, and the technical pages (Products, Docs, FAQ).
+2. The user: About, History and the other marketing pages. Claude Code's drafts
    of the home page and Donate are for the user to make more human.
 
 ## Positioning
