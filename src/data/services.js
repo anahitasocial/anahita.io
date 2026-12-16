@@ -297,7 +297,7 @@ export const groups = [
           ['Refused by DID', 'a Bluesky account the server refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
           ['Bring your follows', 'follow here the people you already follow on Bluesky, and bring here the people who follow you there, the most recent thousand by default.'],
           ['Videos as videos', 'videos and sounds up to ten minutes go as Bluesky’s own videos, through its video service.'],
-          ['Long notes as threads', 'a note too long for one post goes there as a thread of its own, split at a paragraph or a sentence, never cut with a link back.'],
+          ['One post each', 'with Bluesky connected, a profile’s posts are held to Bluesky’s 300 letters, whoever they are for: a longer note is split into a thread as it is written, so it reads the same in both places.'],
           ['Events', 'an event anybody may see is written to its host’s connected account as a calendar record, with a post leading to it; answers from apps that write calendar records come back here.'],
         ],
       },
