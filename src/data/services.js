@@ -96,7 +96,7 @@ export const groups = [
         text: 'Notes, articles and topics.',
         doc: 'post-language',
         details: [
-          ['Short posts', '500 characters, as on most of the fediverse, a link counted as 23, and 300, Bluesky’s own, for one that goes there; longer writing is a thread, an article or a topic.', ['fediverse', 'bluesky']],
+          ['Short posts', '500 characters, as on most of the fediverse, a link counted as 23, and 300, Bluesky’s own, for whoever connects their Bluesky account; longer writing is a thread, an article or a topic.', ['fediverse', 'bluesky']],
           ['Drafts', 'articles and topics can be kept as drafts and published when ready.'],
           ['Embeds and citations', 'an address on a line of its own shows the post or a card for the page; the posts that cite or quote a post are listed under it as “Cited by”.'],
           ['Quotes by consent', 'authors choose who may quote them, and can take their post out of any quote.'],
@@ -152,7 +152,7 @@ export const groups = [
         details: [
           ['Curated where posts are found', 'Add to collection or Add to timeline on any post, not the composer; a new one is a draft, seen by its maker alone and sent nowhere, until Publish.'],
           ['Timelines', 'posts down a line of dates, each with its date as precise as it is known, a year to a minute, and a caption, as a gallery’s wall card.', ['fediverse']],
-          ['Auto-generated', 'a timeline gathered from hashtags and locations, of the kinds chosen, posted between a start and an end, by the custom feeds’ own terms.'],
+          ['Recorded', 'a timeline that gathers, for the days chosen, what hashtags, locations and the people who wrote the posts find, as it arrives, late arrivals from other servers too; or captures a time that has passed, as far back as one likes. Its own profile’s posts whoever may see them; others’ only when public.'],
           ['Asked, then approved', 'a profile may let its followers ask to add a post; nothing goes in until whoever looks after it approves.'],
           ['Up to 100 posts', 'notes, articles, photos, videos, sounds or topics, never replies, in the order its maker chooses.'],
           ['Seen as each post allows', 'a post in a collection shows only to those who could see it anyway, and the count says no more.'],
@@ -297,6 +297,7 @@ export const groups = [
           ['Refused by DID', 'a Bluesky account the server refuses is heard no more and removed, by what does not change, whatever its handle becomes.'],
           ['Bring your follows', 'follow here the people you already follow on Bluesky, and bring here the people who follow you there, the most recent thousand by default.'],
           ['Videos as videos', 'videos and sounds up to ten minutes go as Bluesky’s own videos, through its video service.'],
+          ['Long notes as threads', 'a note too long for one post goes there as a thread of its own, split at a paragraph or a sentence, never cut with a link back.'],
           ['Events', 'an event anybody may see is written to its host’s connected account as a calendar record, with a post leading to it; answers from apps that write calendar records come back here.'],
         ],
       },
