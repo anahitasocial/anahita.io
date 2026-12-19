@@ -136,7 +136,9 @@ export const groups = [
           ['Several sizes', 'MP4 at 1080, 720 and 360 by default, up to 4K, with a poster frame.'],
           ['Nothing hidden in the file', 'every file shown is encoded afresh, and the original is deleted.'],
           ['GIFs as loops', 'animated GIFs become silent looping videos, a fraction of the size.'],
-          ['Sounds', 'MP3, M4A, Ogg, Opus, WAV or FLAC, up to an hour, posted as a sound with its cover; or recorded in the page, where the server allows it. Brought to an even loudness, with a cover chosen as it is posted, or the author’s photo.'],
+          ['Sounds', 'MP3, M4A, Ogg, Opus, WAV or FLAC, up to an hour, made AAC at 256 kbit/s, good enough for music; or recorded in the page, where the server allows it. Brought toward an even loudness by one gain, its range never pressed, with a cover chosen as it is posted, or the author’s photo.'],
+          ['Audio albums', 'up to twenty recordings in one post, each named and with its own picture, played in order or shuffled under one cover image.'],
+          ['Progress you can see', 'what is being made says how far it has got, or that it waits its turn, never a wait that looks the same whether work goes on or not.'],
           ['Sounds elsewhere', 'fediverse servers play the sound themselves, its cover beside it; Bluesky, which takes no sound, plays it as a video, its cover still.', ['fediverse', 'bluesky']],
           ['Videos from elsewhere', 'a video from another server is copied here the first time it is played, and plays from this server.'],
           ['Checked on every play', 'each play checks again that the viewer may see the post.'],
@@ -411,10 +413,10 @@ export const groups = [
         details: [
           ['The same for all', 'crawlers and people are sent the same page; nobody is told apart.'],
           ['Public only', 'a page is described only if its post and profile are public.'],
-          ['Cards of their own', 'a profile’s link shows its cover, its profile photo and its handle; a post’s shows its own picture, or its author’s.'],
+          ['Cards of their own', 'a profile’s link shows its cover, its profile photo and its handle; a post’s shows its own picture, or its author’s; a hashtag’s, a location’s, a shared feed’s and each directory page’s, its icon, its name and what it is.'],
           ['Handles on your domain', 'the fediverse finds @name@your-domain at the main address.'],
           ['Search engines', 'each profile chooses whether search engines may index it and its posts; nothing is hidden.'],
-          ['RSS feeds', 'a profile’s, a hashtag’s, a location’s and a shared feed’s newest public posts, at their address and .rss; nothing counted.'],
+          ['RSS feeds', 'a profile’s, a hashtag’s, a location’s and a shared feed’s newest public posts, at their address and .rss, an album’s every picture and recording in it; nothing counted.'],
         ],
       },
       {
