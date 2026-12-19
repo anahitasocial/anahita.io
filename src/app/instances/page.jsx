@@ -2,11 +2,12 @@ import Avatar from '@mui/material/Avatar';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Card from '@mui/material/Card';
-import CardActions from '@mui/material/CardActions';
+import CardActionArea from '@mui/material/CardActionArea';
 import CardContent from '@mui/material/CardContent';
 import Grid from '@mui/material/Grid';
 import MuiLink from '@mui/material/Link';
 import Typography from '@mui/material/Typography';
+import OpenInNew from '@mui/icons-material/OpenInNew';
 import Link from '../../components/Link';
 import PageHeader from '../../components/PageHeader';
 import Section from '../../components/Section';
@@ -29,28 +30,50 @@ export default function Instances() {
         <Grid container spacing={3}>
           {instances.map(({ name, url, logo, description, joining, where, since }) => (
             <Grid key={url} size={{ xs: 12, sm: 6, md: 4 }}>
-              <Card sx={{ height: '100%', display: 'flex', flexDirection: 'column' }}>
-                <CardContent sx={{ flexGrow: 1 }}>
-                  <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-                    <Avatar src={logo} alt="" sx={{ width: 48, height: 48 }} />
-                    <Box sx={{ minWidth: 0 }}>
-                      <Typography variant="subtitle1" component="h3" sx={{ fontWeight: 500 }}>
-                        {name}
-                      </Typography>
-                      <Typography variant="body2" color="text.secondary">
-                        {description}
-                      </Typography>
+              {/* The whole card is one link to the server, in a tab of its
+                  own; its button is the same link, shown where a card's
+                  action is, and no second one. */}
+              <Card sx={{ height: '100%' }}>
+                <CardActionArea
+                  href={url}
+                  target="_blank"
+                  rel="noopener"
+                  sx={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'stretch' }}
+                >
+                  <CardContent sx={{ flexGrow: 1 }}>
+                    <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+                      <Avatar src={logo} alt="" sx={{ width: 48, height: 48 }} />
+                      <Box sx={{ minWidth: 0 }}>
+                        <Typography variant="subtitle1" component="h3" sx={{ fontWeight: 500 }}>
+                          {name}
+                        </Typography>
+                        <Typography variant="body2" color="text.secondary">
+                          {description}
+                        </Typography>
+                      </Box>
                     </Box>
+                    <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
+                      {[joining, where, `since ${since}`].filter(Boolean).join(' · ')}
+                    </Typography>
+                  </CardContent>
+                  <Box sx={{ p: 1 }}>
+                    {/* What it looks like, not a control of its own: the
+                        card around it is the link, and names the server. */}
+                    <Button
+                      component="span"
+                      variant="contained"
+                      disableElevation
+                      disableRipple
+                      fullWidth
+                      tabIndex={-1}
+                      aria-hidden="true"
+                      endIcon={<OpenInNew />}
+                      sx={{ pointerEvents: 'none' }}
+                    >
+                      Visit
+                    </Button>
                   </Box>
-                  <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
-                    {[joining, where, `since ${since}`].filter(Boolean).join(' · ')}
-                  </Typography>
-                </CardContent>
-                <CardActions sx={{ justifyContent: 'flex-end' }}>
-                  <Button component="a" href={url}>
-                    Visit
-                  </Button>
-                </CardActions>
+                </CardActionArea>
               </Card>
             </Grid>
           ))}

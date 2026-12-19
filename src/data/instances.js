@@ -9,7 +9,7 @@ export const instances = [
     name: 'banu.io',
     url: 'https://banu.io/',
     logo: '/images/instances/banu-io.png',
-    description: 'The 1st Anahita server in the Fediverse',
+    description: 'The first Anahita server in the federated social web',
     joining: 'By invitation',
     where: 'Canada',
     since: '27 October 2026',
