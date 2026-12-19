@@ -1,11 +1,11 @@
 name: An Anahita server
 description: Tell us of a server of Anahita Services you run, for the Servers page on www.anahita.io.
 title: "Server: "
-labels: [instance]
+labels: [server]
 body:
   - type: markdown
     attributes:
-      value: Thank you for running Anahita. What you write here is public. We look at each server, and those we add go on www.anahita.io/instances/ as you say them here.
+      value: Thank you for running Anahita. What you write here is public. We look at each server, and those we add go on www.anahita.io/servers/ as you say them here.
   - type: input
     id: address
     attributes:

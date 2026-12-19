@@ -26,7 +26,7 @@ export const site = {
 // `api`).
 export const navigation = [
   { label: 'Products', href: '/products/' },
-  { label: 'Servers', href: '/instances/' },
+  { label: 'Servers', href: '/servers/' },
   { label: 'Docs', href: '/docs/' },
   { label: 'API', href: '/api/', needs: 'api' },
   { label: 'About', href: '/about/' },

@@ -41,7 +41,7 @@ waits on the user; the **Needs** column names them where they hold work up.
 | 23 | ✅ | Code in the docs coloured by language | — |
 | 24 | ✅ | Anahita Services' docs and the API reference on the site (2026-11-07) | U12 |
 | 25 | ✅ | Launch: `site.hidden` off, `CNAME` to www.anahita.io, roadmap row 91 done in anahita-web. **Launched 2026-11-07,** with the code public | U5, U6, U10 |
-| 26 | ✅ | Instances, `/instances/` (2026-10-28): the instances we would point people to, from `src/data/instances.js`, banu.io the first; "Let us know" by a GitHub form (`.github/ISSUE_TEMPLATE/instance.yml`) or by following @rastin@banu.io | — |
+| 26 | ✅ | Servers, `/servers/` (2026-10-28; `/instances/` until 2026-12-19, which now sends on to it): the servers we would point people to, from `src/data/servers.js`, banu.io the first; "Let us know" by a GitHub form (`.github/ISSUE_TEMPLATE/server.yml`) or by following @rastin@banu.io | — |
 
 ### Waiting on the user
 
