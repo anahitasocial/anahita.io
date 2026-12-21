@@ -10,7 +10,7 @@ export const server = {
     'One open API, described in OpenAPI 3.1 made from the code',
     'Docker Compose on your own machine; Kubernetes when you go live, on any cloud',
     'MySQL, Valkey, RabbitMQ and any S3-compatible object storage',
-    'Open source under the GNU AGPL-3.0; the definitions for talking to it under Apache 2.0',
+    'Open source under the GNU AGPL-3.0; the definitions and the API reference for talking to it under Apache 2.0',
   ],
 };
 
@@ -27,7 +27,7 @@ export const apps = [
     name: 'Anahita Mobile',
     repo: 'anahita-mobile',
     icon: 'phone',
-    text: 'For phones, in React Native, once Anahita Web has settled.',
+    text: 'Anahita Web as an app for iPhone and Android, for every server. Planned.',
   },
   {
     name: 'Anahita CLI',
