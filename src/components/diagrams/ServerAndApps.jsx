@@ -86,7 +86,7 @@ function Wide() {
       <Overline x={430} y={28}>SERVER</Overline>
       {server.drawn}
 
-      <Overline x={780} y={28}>THE OPEN SOCIAL WEB</Overline>
+      <Overline x={780} y={28}>FEDERATED SOCIAL WEB</Overline>
       <Node x={780} y={mid - 100} w={180} h={80} icon={HubOutlined} mark title="The fediverse" lines={['ActivityPub']} size={14} />
       <Node x={780} y={mid + 20} w={180} h={80} icon={BlueskyMark} mark title="Bluesky" lines={['AT Protocol']} size={14} />
       <Link d={`M732 ${mid - 60} L776 ${mid - 60}`} both />

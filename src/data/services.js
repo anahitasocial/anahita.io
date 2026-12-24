@@ -260,7 +260,7 @@ export const groups = [
     ],
   },
   {
-    title: 'The open social web',
+    title: 'The federated social web',
     services: [
       {
         name: 'activitypub-service',
