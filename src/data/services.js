@@ -136,6 +136,7 @@ export const groups = [
           ['Several sizes', 'MP4 at 1080, 720 and 360 by default, up to 4K, with a poster frame.'],
           ['Nothing hidden in the file', 'every file shown is encoded afresh, and the original is deleted.'],
           ['GIFs as loops', 'animated GIFs become silent looping videos, a fraction of the size.'],
+          ['Captions and subtitles', 'kept from the file, or added as it is posted, each with its language; sent with the video to the fediverse and Bluesky.', ['fediverse', 'bluesky']],
           ['Sounds', 'MP3, M4A, Ogg, Opus, WAV or FLAC, up to an hour, made AAC at 256 kbit/s, good enough for music; or recorded in the page, where the server allows it. Brought toward an even loudness by one gain, its range never pressed, with a cover chosen as it is posted, or the author’s photo.'],
           ['Audio albums', 'up to twenty recordings in one post, each named and with its own picture, played in order or shuffled under one cover image.'],
           ['Progress you can see', 'what is being made says how far it has got, or that it waits its turn, never a wait that looks the same whether work goes on or not.'],
@@ -278,6 +279,7 @@ export const groups = [
           ['Delivered', 'sending is retried for two days, and what goes missing is found and sent again.'],
           ['Refusing servers', 'super administrators can refuse a domain and everything under it, on the fediverse and on Bluesky, one by one or from a blocklist shared as a CSV, as fediverse servers export them.'],
           ['Limiting servers', 'a limited server’s posts reach only those who follow its profiles, and a follow from it waits for approval; a shared list’s silenced servers are limited here.'],
+          ['Unlisted stays unlisted', 'a post another server marks unlisted is left out of Explore, hashtags, search and custom feeds here for all but those who follow its author.', ['fediverse']],
           ['Only chosen servers', 'a switch, off unless turned on, by which a server federates only with the servers on its list, Bluesky one entry: for a school or an organisation that wants a closed circle.'],
           ['Camera details', 'EXIF data sent with each photo and read from others, as Pixelfed and Vernissage send it, only while its author shares it.'],
           ['Refusing accounts', 'administrators can refuse one account from another server for the whole server; what was here of it is removed, and nothing more is taken from it or sent to it.'],
@@ -348,6 +350,7 @@ export const groups = [
           ['Rules', 'a report can name the server’s, a group’s or an event’s rule; group administrators see those without the reporters’ names.'],
           ['Reporters protected', 'the person reported is never told who reported them.'],
           ['Acted on from the case', 'a spammer here removed at once, or an account from another server refused for the whole server, and the case closes.'],
+          ['A moderation log', 'what administrators did, to whom and when, kept for good and read by every administrator.'],
         ],
       },
       {
