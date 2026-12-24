@@ -154,7 +154,7 @@ export const groups = [
         brings: 'Collections and timelines',
         details: [
           ['Curated where posts are found', 'Add to collection or Add to timeline on any post, not the composer; a new one is a draft, seen by its maker alone and sent nowhere, until Publish.'],
-          ['Timelines', 'posts down a line of dates, each with its date as precise as it is known, a year to a minute, and a caption, as a gallery’s wall card.', ['fediverse']],
+          ['Timelines', 'posts down a line of dates, each with its date as precise as it is known, a year to a minute, and a caption, as a gallery’s wall card.', ['fediverse', 'bluesky']],
           ['Recorded', 'a timeline that gathers, for the days chosen, what hashtags, locations and the people who wrote the posts find, as it arrives, late arrivals from other servers too; or captures a time that has passed, as far back as one likes. Its own profile’s posts whoever may see them; others’ only when public.'],
           ['Asked, then approved', 'a profile may let its followers ask to add a post; nothing goes in until whoever looks after it approves.'],
           ['Up to 100 posts', 'notes, articles, photos, videos, sounds or topics, never replies, in the order its maker chooses.'],
