@@ -161,6 +161,7 @@ export const groups = [
           ['Seen as each post allows', 'a post in a collection shows only to those who could see it anyway, and the count says no more.'],
           ['Cited', 'each post lists the collections that gather it, and its author is told, and can take it out.'],
           ['Narrowed and read in order', 'by their posts’ locations, hashtags and the people they name, without leaving the page, and one after another in the lightbox.'],
+          ['Played', 'Play all plays its audio and video posts one after the other in the lightbox, with Up next beside them and Shuffle; nothing of it leaves this server.'],
           ['On other servers', 'a public collection goes to the fediverse as an ordered collection and to Bluesky as a post that leads to it; a timeline goes to the fediverse, with a post that tells timelines of it; those of people followed here, on other servers, are kept as they are there.', ['fediverse', 'bluesky']],
         ],
       },
