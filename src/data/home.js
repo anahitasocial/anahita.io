@@ -112,6 +112,9 @@ export const audiences = [
   { title: 'Libraries', text: 'Events, reading groups and collections that stay findable.' },
   { title: 'Newsrooms', text: 'Publish to your readers and to the fediverse at once.' },
   { title: 'Non-profits', text: 'Reach your community without renting it from a centralised platform.' },
+  { title: 'Neighbourhoods', text: 'Local businesses and community centres, each with a channel of its own.' },
+  { title: 'Municipalities', text: 'Council news, public meetings and local services, for residents to follow.' },
+  { title: 'Clubs and communities', text: 'Camera clubs, film societies and forums, around what their members share.' },
 ];
 
 // "Start your own server": the ways to begin. `doc` is a page of Anahita
