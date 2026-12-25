@@ -282,7 +282,7 @@ export const groups = [
           ['Refusing servers', 'super administrators can refuse a domain and everything under it, on the fediverse and on Bluesky, one by one or from a blocklist shared as a CSV, as fediverse servers export them.'],
           ['Limiting servers', 'a limited server’s posts reach only those who follow its profiles, and a follow from it waits for approval; a shared list’s silenced servers are limited here.'],
           ['Unlisted stays unlisted', 'a post another server marks unlisted is left out of Explore, hashtags, search and custom feeds here for all but those who follow its author.', ['fediverse']],
-          ['Only chosen servers', 'a switch, off unless turned on, by which a server federates only with the servers on its list, Bluesky one entry: for a school or an organisation that wants a closed circle.'],
+          ['Only chosen servers', 'a switch, off unless turned on, by which a server federates only with the servers on its list, Bluesky one entry: for a university department or an organisation that wants a closed circle.'],
           ['Camera details', 'EXIF data sent with each photo and read from others, as Pixelfed and Vernissage send it, only while its author shares it.'],
           ['Refusing accounts', 'administrators can refuse one account from another server for the whole server; what was here of it is removed, and nothing more is taken from it or sent to it.'],
           ['Moving', 'somebody followed from here who moves is followed at their new account; a person here moves in from another account, or away after proving who they are, their followers going with them and the old profile pointing the way, as elsewhere on the fediverse.'],

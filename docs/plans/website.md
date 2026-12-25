@@ -133,7 +133,7 @@ Sources:
    "another Mastodon".
 2. **The wedge.** Breadth in one install: people, groups, events, articles,
    photos, videos, custom feeds and websites.
-3. **Readers, in order:** operators (the technical person at a school,
+3. **Readers, in order:** operators (the technical person at a university,
    newsroom, library, research group or non-profit), builders (the open
    API), supporters, and members.
 4. **Three promises:** Yours, Open, Calm.

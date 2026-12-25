@@ -107,7 +107,7 @@ export const graph = [
 ];
 
 export const audiences = [
-  { title: 'Schools', text: 'Classes, clubs and parents, in a place the school runs.' },
+  { title: 'Colleges and universities', text: 'Departments, faculty and adult education, in a place they run.' },
   { title: 'Newsrooms', text: 'Publish to your readers and to the fediverse at once.' },
   { title: 'Libraries', text: 'Events, reading groups and collections that stay findable.' },
   { title: 'Research groups', text: 'Share work in progress, and keep what was learned.' },
