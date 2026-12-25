@@ -21,6 +21,11 @@ export const questions = [
     answer: `The AT Protocol is an open way for social apps to talk to each other. The apps built on it are called the ATmosphere, and Bluesky is the best known of them. Your posts there live in your own account, which you can take from one host to another. Anahita joins the ATmosphere the way an app does: people here can follow people on Bluesky, and anyone who connects the Bluesky account they already have can post there from Anahita.`,
   },
   {
+    id: 'audience',
+    question: 'Who is Anahita for?',
+    answer: `Organisations moving off mainstream, centralised platforms, for digital sovereignty: a place of their own, under their own rules, with a voice on the open web. Colleges and universities give their departments, faculty and adult education a place they run. Research groups share work in progress, and keep what was learned. Libraries hold events and reading groups, with collections that stay findable. Newsrooms publish to their readers and to the fediverse at once. Non-profits reach their community without renting it from a centralised platform. And a neighbourhood brings its local businesses, its community centre and its library together, each with a channel of its own, and its neighbours following the places they use. See [Why Anahita](/docs/services/why-anahita/).`,
+  },
+  {
     id: 'different',
     question: 'How is Anahita different from Mastodon or Pixelfed?',
     answer: `Mastodon and Pixelfed are ready-to-use social networks, each built to do one thing well. Anahita takes a different approach: it gives you the building blocks to create your own platform. You can shape and expand it by adding microservices as you need them, and scale from a single person to hundreds of thousands by adding machines, not starting over. Start with an [Anahita Recipe](/docs/#recipes), a server configured for a specific purpose, then build from there.

@@ -23,7 +23,7 @@ export const promises = [
 
 export const features = [
   { icon: 'person', title: 'People', text: 'Profiles with posts, photos and an About card.' },
-  { icon: 'groups', title: 'Groups', text: 'Spaces with followers, for classes, desks and teams.' },
+  { icon: 'groups', title: 'Groups', text: 'Spaces with followers, for seminars, labs, desks and teams.' },
   { icon: 'event', title: 'Events', text: 'What is on, for anyone to find, and who is going.' },
   { icon: 'rss', title: 'Channels', text: 'Organizations and projects posting as themselves, apart from anyone’s own feed; a blog’s RSS, Atom or JSON feed too, if they like.' },
   { icon: 'article', title: 'Text', text: 'Short notes, long articles and topics, with drafts.' },
@@ -108,9 +108,9 @@ export const graph = [
 
 export const audiences = [
   { title: 'Colleges and universities', text: 'Departments, faculty and adult education, in a place they run.' },
-  { title: 'Newsrooms', text: 'Publish to your readers and to the fediverse at once.' },
-  { title: 'Libraries', text: 'Events, reading groups and collections that stay findable.' },
   { title: 'Research groups', text: 'Share work in progress, and keep what was learned.' },
+  { title: 'Libraries', text: 'Events, reading groups and collections that stay findable.' },
+  { title: 'Newsrooms', text: 'Publish to your readers and to the fediverse at once.' },
   { title: 'Non-profits', text: 'Reach your community without renting it from a centralised platform.' },
 ];
 
