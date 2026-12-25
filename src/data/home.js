@@ -77,7 +77,7 @@ export const features = [
       'OTP by email',
     ],
   },
-  { icon: 'flag', title: 'Moderation', text: 'Reports gathered into cases, with your own reasons and rules. Refuse or limit a whole server, federate only with those you choose, or refuse one account on another. Every action is kept in a log.', wide: true },
+  { icon: 'flag', title: 'Moderation', text: 'Reports gathered into cases, with your own reasons and rules. Refuse or limit a whole server, federate only with those you choose, or refuse one account on another. Every action is kept in a log, and every decision can be appealed.', wide: true },
   { icon: 'download', title: 'Your data', text: 'Download a complete copy of your data at any time. Move between Anahita and other fediverse servers with your social graph: your followers, and who you follow, block and mute.', wide: true },
 ];
 

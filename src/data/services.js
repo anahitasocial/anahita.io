@@ -83,6 +83,7 @@ export const groups = [
           ['Threads in one go', 'up to ten notes, each with words and photos, a GIF, a video or a sound, saved in order.'],
           ['What a server offers', 'one file says which kinds of profile and post a server offers; every profile has only those, and the rest is refused.'],
           ['Purges that finish', 'deleting a profile’s posts goes in batches it can resume, and keeps its handle from being taken.'],
+          ['A server in numbers', 'people, groups and events here and on other servers, counted every hour and published in NodeInfo; never one person’s numbers.'],
         ],
       },
     ],
@@ -352,6 +353,7 @@ export const groups = [
           ['Reporters protected', 'the person reported is never told who reported them.'],
           ['Acted on from the case', 'a spammer here removed at once, or an account from another server refused for the whole server, and the case closes.'],
           ['A moderation log', 'what administrators did, to whom and when, kept for good and read by every administrator.'],
+          ['Appeals', 'whoever a decision is about is told why, and may appeal it once, within 20 days unless the server says otherwise; an accepted appeal undoes it.'],
         ],
       },
       {
