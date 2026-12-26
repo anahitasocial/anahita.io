@@ -63,6 +63,7 @@ export const features = [
       'Topics',
     ],
   },
+  { icon: 'chat', title: 'Messages', text: 'Direct messages, and chats of up to ten that may become a private group. Each person chooses who may write to them; anybody else waits as a request. Replies, reactions and mentions; no read receipts, nobody shown typing, and every message kept encrypted on the server.', wide: true },
   {
     icon: 'fingerprint',
     title: 'Authentication',

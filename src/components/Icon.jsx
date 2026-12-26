@@ -6,6 +6,7 @@ import BrushOutlined from '@mui/icons-material/BrushOutlined';
 import BuildOutlined from '@mui/icons-material/BuildOutlined';
 import BusinessCenterOutlined from '@mui/icons-material/BusinessCenterOutlined';
 import CodeOutlined from '@mui/icons-material/CodeOutlined';
+import ChatBubbleOutlineOutlined from '@mui/icons-material/ChatBubbleOutlineOutlined';
 import CollectionsBookmarkOutlined from '@mui/icons-material/CollectionsBookmarkOutlined';
 import CoffeeOutlined from '@mui/icons-material/CoffeeOutlined';
 import DescriptionOutlined from '@mui/icons-material/DescriptionOutlined';
@@ -60,6 +61,7 @@ const icons = {
   brush: BrushOutlined,
   build: BuildOutlined,
   business: BusinessCenterOutlined,
+  chat: ChatBubbleOutlineOutlined,
   code: CodeOutlined,
   collection: CollectionsBookmarkOutlined,
   coffee: CoffeeOutlined,
