@@ -358,12 +358,14 @@ export const groups = [
       {
         name: 'translation-service',
         icon: 'translate',
-        text: 'Translate under a post or a reply in another language, with the original a tap away.',
+        text: 'Translate under a post, a reply, a profile or a message in another language, with the original a tap away.',
         doc: 'translation',
         details: [
           ['On this server', 'Bergamot, Mozilla’s engine, runs on the server itself with no key, and sends nothing elsewhere.'],
           ['DeepL, if you choose', 'with a key, and only for what anybody may read; the operator sets the order.'],
+          ['Messages stay private', 'a message is translated on the server alone, never by DeepL, and nothing of it is kept.'],
           ['Made once', 'a translation is kept for everybody who asks for it, and a post’s links, mentions and hashtags stay as they are.'],
+          ['The one that needs it', 'a browser translates the whole page, and some send it to their maker’s servers; this translates the one post or message in another language.'],
         ],
       },
     ],

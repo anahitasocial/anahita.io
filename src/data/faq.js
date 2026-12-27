@@ -76,4 +76,13 @@ Mastodon and Pixelfed are also excellent projects, sustained by dedicated volunt
     question: 'What are the licences?',
     answer: `Anahita Services is under the GNU AGPL-3.0: anyone may run, change and share it, and whoever runs a changed version for others offers those people its source. The definitions of the calls between its services are under the Apache 2.0 licence, so that anyone can build services of their own that talk to Anahita, in any language and under any licence. Anahita Web is under the MIT licence. The API reference is under the Apache 2.0 licence too, so that a client made from it may be under any licence. The documentation of every repository is under Creative Commons Attribution 4.0: it may be copied, translated and adapted, with credit to rmd studio, and the commands and code in it may be copied freely. This website's code is under the MIT licence, and its words and pictures under Creative Commons Attribution 4.0. The name Anahita and its logo are under neither: Anahita is a registered trademark of rmd studio in Canada, and the name and logo may not be used to present anything as Anahita's own. Everything is © rmd studio.`,
   },
+  {
+    id: 'translation',
+    question: 'Browsers translate pages already. Why does Anahita translate?',
+    answer: `Because a feed mixes languages. A browser translates the whole page, the app’s own words with it, and offers to only when most of the page is in another language: one post in German among many in English gets no offer. Anahita puts Translate under the one post, reply, profile or message that needs it.
+
+It is private, too. Some browsers send the page to their maker’s servers to translate it, a chat with it. Anahita translates on your own server with Bergamot, Mozilla’s engine, and a message is never sent anywhere else, nor kept.
+
+And it is made once: a post is translated once for everybody who reads it, and the mobile app and other apps on the API have it too, where there is no browser to translate. A server that would rather not runs no translator, and its people keep their browser’s.`,
+  },
 ];
