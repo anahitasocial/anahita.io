@@ -41,6 +41,12 @@ anybody changing it, a person or an agent.
    cookies, no fonts or scripts from a CDN.
 7. Check every change in headless Chrome at 1280×900 and 390×844, in light
    and dark, and look at the screenshots.
+8. Thank those who inspire us. When a design or a feature takes
+   inspiration from another person's or project's work, name them and thank
+   them: a line where the feature is described, and in the README's "With
+   thanks" (made when first needed). Sincere and specific; in the pages
+   and docs, not code comments; and a credit, once given, is never removed
+   (2026-12-27).
 
 <!-- BEGIN:nextjs-agent-rules -->
 
