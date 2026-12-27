@@ -65,6 +65,17 @@ export const features = [
   },
   { icon: 'chat', title: 'Messages', text: 'Direct messages, with people here, on the fediverse and on Bluesky, and chats of up to ten that may become a private group. Each person chooses who may write to them; anybody else waits as a request. Replies, reactions and mentions; no read receipts, nobody shown typing, and every message encrypted on the way and kept encrypted on the server.', wide: true },
   {
+    icon: 'translate',
+    title: 'Translation',
+    text: 'Translate, under anything in another language, puts it in the reader’s own: by a translator your server runs itself, with no key and nothing sent away, or by DeepL too, if you choose, for what anybody may read. Messages never leave your server.',
+    wide: true,
+    chips: [
+      'Posts',
+      'Profiles',
+      'Messages',
+    ],
+  },
+  {
     icon: 'fingerprint',
     title: 'Authentication',
     text: 'Your own identity provider, for Anahita’s apps and anybody else’s.',
