@@ -54,7 +54,7 @@ const globe = instancesOnGlobe.map(([lon, lat, people]) => onGlobe(lon, lat, peo
 
 // Where the instances sit, on a globe, and how many people each has: a
 // longitude, a latitude and a count. Every network turns, in the same
-// direction and at the same speed (the user, 2026-11-16, for the home page;
+// direction and at the same speed (2026-11-16, for the home page;
 // 2026-11-17, for every page). The first is the home page's, the Instances
 // page's turned a little and mirrored north to south, so that the two
 // differ; the others give each page a variation of it, a few small

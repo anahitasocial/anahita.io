@@ -3,7 +3,7 @@ import Typography from '@mui/material/Typography';
 
 // The frame: white, wider at the bottom, with a soft shadow, and white in
 // dark mode too, as a real one would be on a dark table. Every picture on
-// the site is shown in one (the user, 2026-11-16): here, a post's card
+// the site is shown in one (2026-11-16): here, a post's card
 // (blog/[slug]/page.jsx) and a picture in a post (Prose.jsx).
 export const polaroidFrame = {
   p: 1.5,

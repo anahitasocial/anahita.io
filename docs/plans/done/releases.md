@@ -1,11 +1,11 @@
 # Releases on anahita.io, and in the Anahita channel (roadmap row 161)
 
-Asked for by the user on 2026-11-18: when anahita-services or anahita-web is
+Asked for on 2026-11-18: when anahita-services or anahita-web is
 released, the Anahita channel on banu.io says so, without anything tied to
-GitHub. Settled with the user the same day: no webhooks and no bot; the
+GitHub. Settled the same day: no webhooks and no bot; the
 releases go into anahita.io's own feed, which the channel reads already, one
 post a day at most, with the blog's posts. Planned and built the same day,
-at the user's word ("let's have the releases page and them showing in the
+at our word ("let's have the releases page and them showing in the
 feeds working tonight"); the first day in the feed is 2026-11-18.
 
 ## Contents
@@ -83,7 +83,7 @@ channel posts as its words (300 characters at most): the title's versions in
 a sentence, and, on a day with an Upgrading section, "Read the upgrading
 notes before upgrading." first, so that operators see it; then what the
 web release works with. With the title, the address and the hashtags it
-fits in one Bluesky post (`src/lib/bluesky.js`; the user, 2026-11-22): when
+fits in one Bluesky post (`src/lib/bluesky.js`; 2026-11-22): when
 it would not, the sentence that says the title again goes first, then what
 the web release works with; the upgrading notes stay.
 
@@ -135,7 +135,7 @@ One phase, in anahita.io. **Done 2026-11-18,** but for step 5:
 4. Checked with headless Chrome at desktop and mobile sizes, the feed read
    by syndication-service's own parser, and a build with a fake "today"
    showing the day after a release added and the day itself left out.
-5. The channel connected, if it is not, by its admins (the user).
+5. The channel connected, if it is not, by its admins.
 
 ## Documentation
 

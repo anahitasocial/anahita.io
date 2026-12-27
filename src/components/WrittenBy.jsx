@@ -3,7 +3,7 @@ import Typography from '@mui/material/Typography';
 import Link from './Link';
 
 // Who wrote a page of the docs or the API, at its foot, with the section of
-// About that says how the site is written (the user, 2026-10-27: people
+// About that says how the site is written (2026-10-27: people
 // should know how much is written by Claude Code).
 export default function WrittenBy({ sx }) {
   return (

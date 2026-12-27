@@ -10,8 +10,7 @@ export const CORNER_RADII = {
   xl: 24,
 };
 
-// The site's own: sm on a wider screen, md below 600 pixels (the user,
-// 2026-11-21), unless somebody chooses.
+// The site's own: sm on a wider screen, md below 600 pixels (2026-11-21), unless somebody chooses.
 export const DEFAULT_CORNERS = 'sm';
 export const DEFAULT_CORNERS_MOBILE = 'md';
 

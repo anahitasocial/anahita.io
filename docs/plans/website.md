@@ -5,10 +5,10 @@ application, whose email was turned off on 2026-10-15.
 
 ## Checklist
 
-`⬜ todo` · `🚧 in progress` · `✅ done` · `⏳ waiting on the user`
+`⬜ todo` · `🚧 in progress` · `✅ done` · `⏳ waiting on Rastin`
 
 `#` is the row, which is how work is referred to. Rows `U1`, `U2`… are what
-waits on the user; the **Needs** column names them where they hold work up.
+waits on Rastin; the **Needs** column names them where they hold work up.
 
 | # | State | Item | Needs |
 | --- | --- | --- | --- |
@@ -31,8 +31,8 @@ waits on the user; the **Needs** column names them where they hold work up.
 | 15 | ✅ | Diagrams, drawn as SVG in the theme's colours: Server and Apps, federation, the graph | — |
 | **M3. The story** | ⬜ | | |
 | 16 | ✅ | About (was History): who makes Anahita, then the story and a timeline of Polaroids with captions | — |
-| 17 | — | ~~About~~: left out by the user on 2026-10-25; the home page says what Anahita is, History where it came from, the FAQ who makes it | — |
-| 18 | — | ~~Brand~~: left out by the user on 2026-10-25; the README says how the name and mark may be used | — |
+| 17 | — | ~~About~~: left out on 2026-10-25; the home page says what Anahita is, History where it came from, the FAQ who makes it | — |
+| 18 | — | ~~Brand~~: left out on 2026-10-25; the README says how the name and mark may be used | — |
 | 19 | ✅ | A sharp logo and favicon from the vector file | U1 |
 | **M4. Before launch** | ✅ | | |
 | 20 | ✅ | Blog drafts (`draft: true`) and a template for new posts | — |
@@ -43,7 +43,7 @@ waits on the user; the **Needs** column names them where they hold work up.
 | 25 | ✅ | Launch: `site.hidden` off, `CNAME` to www.anahita.io, roadmap row 91 done in anahita-web. **Launched 2026-11-07,** with the code public | U5, U6, U10 |
 | 26 | ✅ | Servers, `/servers/` (2026-10-28; `/instances/` until 2026-12-19, which now sends on to it): the servers we would point people to, from `src/data/servers.js`, banu.io the first; "Let us know" by a GitHub form (`.github/ISSUE_TEMPLATE/server.yml`) or by following @rastin@banu.io | — |
 
-### Waiting on the user
+### Waiting on Rastin
 
 | # | State | What | Where it goes | Unblocks |
 | --- | --- | --- | --- | --- |
@@ -89,21 +89,21 @@ Sources:
 9. [Liberapay on Wikipedia](https://en.wikipedia.org/wiki/Liberapay)
 10. [Techlore: Is Stripe killing Liberapay?](https://blog.techlore.tech/stripe-liberapay)
 
-## What was settled (the user, 2026-10-24)
+## What was settled (2026-10-24)
 
 1. **Next.js with Material UI, exported as static files.** Jekyll was
-   dropped because the local Ruby was too old to build its gems and the user
+   dropped because the local Ruby was too old to build its gems and we
    preferred no Ruby. Astro was weighed and dropped, because MUI works there
    only as separate islands. With Next.js the site uses real MUI, and can
    later share one theme with anahita-web.
 2. **Hosted on GitHub Pages** at www.anahita.io, built by
    `.github/workflows/pages.yml`. Until launch, at staging.anahita.io, kept
    out of search engines.
-3. **MUI's default colours** until the user chooses Anahita's own.
+3. **MUI's default colours** until we choose Anahita's own.
 4. **The logo:** `public/images/logo.svg`, drawn from the identity's own
    vector file (`Desktop/Anahita/identity/…/Anahita_base.pdf`), without its
    star and facing right; PNG copies at 32, 180 and 512 pixels for icons.
-5. **Photos:** placeholders until the user sends them. No AI-generated
+5. **Photos:** placeholders until Rastin sends them. No AI-generated
    images; technical subjects are drawn as SVG diagrams.
 6. **Donations** through Open Collective, GitHub Sponsors and Liberapay.
 7. **The docs are rendered on the site,** read from the repositories at
@@ -123,8 +123,8 @@ Sources:
 ## Who writes what
 
 1. Claude Code: the frame, and the technical pages (Products, Docs, FAQ).
-2. The user: About, History and the other marketing pages. Claude Code's drafts
-   of the home page and Donate are for the user to make more human.
+2. Rastin: About, History and the other marketing pages. Claude Code's drafts
+   of the home page and Donate are for Rastin to make more human.
 
 ## Positioning
 
@@ -154,7 +154,7 @@ Sources:
 | FAQ | `/faq/` | Numbered questions: the fediverse, a server, the AT Protocol, how Anahita differs, federation is opt-in, the graph, the chronological feed, tracking, what it takes to run, who makes it, the licences |
 | Blog | `/blog/` | Posts in Markdown (`content/blog/`), with an Atom feed at `/feed.xml`, named in every page's `<head>` |
 | Donate | `/donate/` | Why, where the money goes, the three platforms |
-| About | `/about/` | Who makes Anahita, then History: the user's story and twelve Polaroids, 2010 to 2015 |
+| About | `/about/` | Who makes Anahita, then History: Rastin's story and twelve Polaroids, 2010 to 2015 |
 
 The docs stay in their repositories, one set for people and agents alike.
 `scripts/fetch-docs.mjs` copies each repository's `docs/` (without

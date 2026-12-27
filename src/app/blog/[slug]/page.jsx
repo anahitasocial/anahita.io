@@ -63,7 +63,7 @@ export default async function Post({ params }) {
         </MuiLink>
         {/* Its card, the picture shown where it is shared, first, as every
             picture is: in a Polaroid's frame (components/Polaroid.jsx), but
-            straight, not tilted: it heads the page (the user, 2026-11-16). */}
+            straight, not tilted: it heads the page (2026-11-16). */}
         {post.image && (
           <Box component="figure" sx={{ ...polaroidFrame, mx: 0, mt: 3, mb: 5 }}>
             <Box
@@ -89,7 +89,7 @@ export default async function Post({ params }) {
               {post.author} · <time dateTime={post.published}>{formatDate(post.date)}</time>
             </Typography>
             {/* Short: each network by its mark, its name said to a screen
-                reader (the user, 2026-11-16). */}
+                reader (2026-11-16). */}
             {author && (author.fediverse || author.bluesky) && (
               <Typography
                 variant="body2"

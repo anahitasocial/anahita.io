@@ -17,7 +17,7 @@ const folder = path.join(process.cwd(), 'content/blog');
 
 // From this day on, a post published must fit on Bluesky whole: its title,
 // summary, address and hashtags, as the Anahita channel posts them there
-// (lib/bluesky.js; the user, 2026-11-22). The posts before it stay as they
+// (lib/bluesky.js; 2026-11-22). The posts before it stay as they
 // went out.
 const FITS_FROM = '2026-11-22';
 

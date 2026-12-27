@@ -67,7 +67,7 @@ function Palettes({ current, choose, corners, chooseCorners, onClose, mobile }) 
   const size = mobile ? 40 : 32;
   // The swatch whose name is shown, on a pointer over it. Closed when it is
   // pressed: left open while the site takes on the new colours, the name
-  // was drawn again at the left edge of the screen (the user, 2026-11-16),
+  // was drawn again at the left edge of the screen (2026-11-16),
   // and the card's title says the name by then.
   const [named, setNamed] = useState(null);
   return (
@@ -78,7 +78,7 @@ function Palettes({ current, choose, corners, chooseCorners, onClose, mobile }) 
         </Typography>
         {/* Reset at the top, beside close, once something is chosen, as
             anahita-web has it: at the foot it was out of sight, and in the
-            home-screen app under the home bar (the user, 2026-11-21). */}
+            home-screen app under the home bar (2026-11-21). */}
         {(current || corners) && (
           <Button
             size="small"

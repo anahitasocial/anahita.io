@@ -4,7 +4,7 @@
 // syndication-service, ContentOf); its Bluesky account then posts that,
 // with the address shown short (atproto-service, bsky.ShortLink). Bluesky
 // takes 300 letters; past that the post is cut, mid-sentence. So whatever
-// goes into the feed is made to fit (the user, 2026-11-22).
+// goes into the feed is made to fit (2026-11-22).
 
 // What Bluesky takes, in letters, counted as Anahita counts them.
 export const BLUESKY_MAX = 300;

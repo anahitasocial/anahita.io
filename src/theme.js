@@ -5,7 +5,7 @@ import palettes from './data/palettes';
 import { CORNER_RADII, DEFAULT_CORNERS } from './lib/corners';
 
 // The site's colours: Forest + terracotta, from the picker's palettes, chosen
-// by the user on 2026-11-22 for anahita.io, after Peacock + copper the day
+// on 2026-11-22 for anahita.io, after Peacock + copper the day
 // before (anahita-web keeps ink and signal red, chosen 2026-10-25). Light
 // or dark is a class on <html>: set from the
 // operating system before the page paints (InitColorSchemeScript), then by
