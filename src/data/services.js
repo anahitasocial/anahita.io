@@ -355,6 +355,17 @@ export const groups = [
           ['Cards that last', 'the card is kept with the note, and reads the same if the page changes or goes.'],
         ],
       },
+      {
+        name: 'translation-service',
+        icon: 'translate',
+        text: 'Translate under a post or a reply in another language, with the original a tap away.',
+        doc: 'translation',
+        details: [
+          ['On this server', 'Bergamot, Mozilla’s engine, runs on the server itself with no key, and sends nothing elsewhere.'],
+          ['DeepL, if you choose', 'with a key, and only for what anybody may read; the operator sets the order.'],
+          ['Made once', 'a translation is kept for everybody who asks for it, and a post’s links, mentions and hashtags stay as they are.'],
+        ],
+      },
     ],
   },
   {

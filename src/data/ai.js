@@ -6,7 +6,7 @@ export const ai = {
   title: 'Anahita AI',
   // For search engines and shared links: what it is, in about 155 characters.
   description:
-    'Anahita AI: open-source AI for a self-hosted social network on the fediverse. Alt-text drafts, translation, and open science on a knowledge graph.',
+    'Anahita AI: open-source AI for a self-hosted social network on the fediverse. Alt-text drafts, help for administrators, and open science on a knowledge graph.',
   subtitle:
     'Open-source AI for Anahita, the self-hosted social network on the fediverse and Bluesky, with a language model each server chooses and can run on its own machines. It drafts, and people decide. Alt-text drafts are in development; the rest is coming soon.',
 };
@@ -37,11 +37,6 @@ export const planned = [
     name: 'Ask, for administrators',
     icon: 'query_stats',
     text: 'Questions in plain words, such as “how many new accounts this week?”, answered from the server’s statistics, with the numbers and the period they came from. Counts for the whole server only.',
-  },
-  {
-    name: 'Translation',
-    icon: 'translate',
-    text: 'Translate under a post in another language, from this server or another, with the original a tap away. Through LibreTranslate, DeepL or the server’s own model.',
   },
   {
     name: 'A thread in brief',

@@ -33,6 +33,7 @@ import ShareOutlined from '@mui/icons-material/ShareOutlined';
 import StorageOutlined from '@mui/icons-material/StorageOutlined';
 import SwapHorizOutlined from '@mui/icons-material/SwapHorizOutlined';
 import TagOutlined from '@mui/icons-material/TagOutlined';
+import TranslateOutlined from '@mui/icons-material/TranslateOutlined';
 import UpgradeOutlined from '@mui/icons-material/UpgradeOutlined';
 import VideocamOutlined from '@mui/icons-material/VideocamOutlined';
 import WebOutlined from '@mui/icons-material/WebOutlined';
@@ -100,6 +101,7 @@ const icons = {
   share: ShareOutlined,
   sweep: CleaningServicesOutlined,
   tag: TagOutlined,
+  translate: TranslateOutlined,
   upgrade: UpgradeOutlined,
   video: VideocamOutlined,
   web: WebOutlined,
