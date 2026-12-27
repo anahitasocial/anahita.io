@@ -44,7 +44,7 @@ const gives = {
   'hashtag-service': 'hashtags',
   'location-service': 'locations, maps',
   'auth-service': 'sign-in, accounts',
-  'abuse-report-service': 'reports',
+  'moderation-service': 'reports, appeals',
   'graph-grpc-service': 'the graph',
   'file-grpc-service': 'files',
   'mail-grpc-service': 'email',
@@ -61,7 +61,7 @@ const kindOf = {
   'hashtag-service': 'finding',
   'location-service': 'finding',
   'auth-service': 'safety',
-  'abuse-report-service': 'safety',
+  'moderation-service': 'safety',
 };
 const KINDS = ['posts', 'people', 'finding', 'safety', 'other'];
 const rows = KINDS

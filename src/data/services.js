@@ -180,6 +180,7 @@ export const groups = [
           ['Text and links', 'words, links and posts shared as their card, read by each reader as they may see the post; no pictures, and no previews that would visit what a message holds.'],
           ['Replies, reactions and mentions', 'a message quoted above another; one emoji from each person, which reaches other servers too, a favourite from there kept as ❤️; and @ for somebody in a chat of several, told without the words.'],
           ['Kept encrypted', 'every message sealed under a key of its chat’s own, itself sealed under the server’s key, so a stolen disk or backup cannot be read.'],
+          ['Encrypted on the way', 'TLS from the app to the server, and mutual TLS between its parts, so a message crosses no network in the clear.'],
           ['Nobody tracked', 'no read receipts and nobody shown as typing; a new message changes a count, and is never emailed.'],
           ['Reports and downloads', 'a report carries the messages picked, read by the administrators alone; a download holds somebody else’s messages only where they allow it.'],
         ],
@@ -360,7 +361,7 @@ export const groups = [
     title: 'Safety and your data',
     services: [
       {
-        name: 'abuse-report-service',
+        name: 'moderation-service',
         icon: 'flag',
         text: 'Reports of people and posts, and the cases administrators decide.',
         doc: 'abuse-reports',
