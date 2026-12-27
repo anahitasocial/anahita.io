@@ -204,7 +204,7 @@ export const groups = [
         details: [
           ['Open maps', 'addresses found with OpenStreetMap’s Photon and Nominatim, which can be run yourself.'],
           ['The operator decides', 'who may add a location: administrators, anyone signed in, or super administrators.'],
-          ['Understood elsewhere', 'up to five per post, sent to other servers in the form Pixelfed reads.', ['fediverse']],
+          ['Understood elsewhere', 'up to five per post, sent to other servers in the form photo-sharing servers on the fediverse read.', ['fediverse']],
           ['Nearby and trending', 'locations within a distance of a point, and those used most lately.'],
         ],
       },
