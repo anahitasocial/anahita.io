@@ -177,7 +177,7 @@ export const groups = [
           ['Consent first', 'each person chooses who may write to them, people they follow by default; anybody else’s message waits as a request.'],
           ['Chats of up to ten', 'one chat between two people, always; a chat of several has admins, a name, a photo and an invite link, and may become a private group.'],
           ['On other servers', 'people on the fediverse, as private mentions, and on Bluesky, through each person’s own connected account, in a chat of two; Bluesky’s group chats are written in here and made in its app.', ['fediverse', 'bluesky']],
-          ['Text and links', 'words, links and posts shared as their card, read by each reader as they may see the post; no pictures, and no previews that would visit what a message holds.'],
+          ['Words, photos and links', 'words, links, up to four photos with their descriptions, and posts shared as their card, read by each reader as they may see the post; photos are sealed as the words are, and not sent in Bluesky chats, which take words alone; no previews that would visit what a message holds.', ['fediverse']],
           ['Replies, reactions and mentions', 'a message quoted above another; one emoji from each person, which reaches other servers too, a favourite from there kept as ❤️; and @ for somebody in a chat of several, told without the words.'],
           ['Kept encrypted', 'every message sealed under a key of its chat’s own, itself sealed under the server’s key, so a stolen disk or backup cannot be read.'],
           ['Encrypted on the way', 'TLS from the app to the server, and mutual TLS between its parts, so a message crosses no network in the clear.'],
