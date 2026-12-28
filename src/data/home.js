@@ -63,7 +63,7 @@ export const features = [
       'Topics',
     ],
   },
-  { icon: 'chat', title: 'Messages', text: 'Direct messages, with people here, on the fediverse and on Bluesky, and chats of up to ten that may become a private group. Each person chooses who may write to them; anybody else waits as a request. Photos, replies, reactions and mentions; no read receipts, nobody shown typing, and every message encrypted on the way and kept encrypted on the server.', wide: true },
+  { icon: 'chat', title: 'Messages', text: 'Direct messages, with people here, on the fediverse and on Bluesky, and chats of up to ten that may become a private group. Each person chooses who may write to them; anybody else waits as a request. Photos, voice notes, replies, reactions and mentions; no read receipts, nobody shown typing, and every message encrypted on the way and kept encrypted on the server.', wide: true },
   {
     icon: 'translate',
     title: 'Translation',
