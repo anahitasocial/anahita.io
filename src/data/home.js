@@ -63,7 +63,7 @@ export const features = [
       'Topics',
     ],
   },
-  { icon: 'chat', title: 'Messages', text: 'Direct messages, with people here, on the fediverse and on Bluesky, and chats of up to ten that may become a private group. Each person chooses who may write to them; anybody else waits as a request. Photos, voice notes, replies, reactions and mentions; no read receipts, nobody shown typing, and every message encrypted on the way and kept encrypted on the server.', wide: true },
+  { icon: 'chat', title: 'Messages', text: 'Direct messages, with people here, on the fediverse and on Bluesky, and chats of up to ten that may become a private group. Each person chooses who may write to them; anybody else waits as a request. Photos, voice notes, replies, reactions and mentions, and a timer that makes new messages vanish; no read receipts, nobody shown typing, and every message encrypted on the way and kept encrypted on the server.', wide: true },
   {
     icon: 'translate',
     title: 'Translation',
@@ -90,7 +90,7 @@ export const features = [
     ],
   },
   { icon: 'flag', title: 'Moderation', text: 'Reports gathered into cases, with your own reasons and rules. Refuse or limit a whole server, federate only with those you choose, or refuse one account on another. Every action is kept in a log, and every decision can be appealed.', wide: true },
-  { icon: 'download', title: 'Your data', text: 'Download a complete copy of your data at any time. Move between Anahita and other fediverse servers with your social graph: your followers, and who you follow, block and mute.', wide: true },
+  { icon: 'download', title: 'Your data', text: 'Download a complete copy of your data at any time, and have your old posts deleted, keeping what you choose. Move between Anahita and other fediverse servers with your social graph: your followers, and who you follow, block and mute.', wide: true },
 ];
 
 // "Built on a graph": what the graph does for each part of Anahita, from
