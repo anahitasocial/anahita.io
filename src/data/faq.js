@@ -27,12 +27,12 @@ export const questions = [
   },
   {
     id: 'different',
-    question: 'How is Anahita different from Mastodon or Pixelfed?',
-    answer: `Mastodon and Pixelfed are ready-to-use social networks, each built to do one thing well. Anahita takes a different approach: it gives you the building blocks to create your own platform. You can shape and expand it by adding microservices as you need them, and scale from a single person to hundreds of thousands by adding machines, not starting over. Start with an [Anahita Recipe](/docs/#recipes), a server configured for a specific purpose, then build from there.
+    question: 'How is Anahita different from Mastodon, Pixelfed or NodeBB?',
+    answer: `Mastodon, Pixelfed and NodeBB are ready-to-use social networks, each built to do one thing well. Anahita takes a different approach: it gives you the building blocks to create your own platform. You can shape and expand it by adding microservices as you need them, and scale from a single person to hundreds of thousands by adding machines, not starting over. Start with an [Anahita Recipe](/docs/#recipes), a server configured for a specific purpose, then build from there.
 
-For a feature-by-feature comparison, see [Anahita, Mastodon and Pixelfed side by side](https://fedidb.com/software/compare?software=anahita,mastodon,pixelfed) on FediDB.
+For a feature-by-feature comparison, see [Anahita, Mastodon, Pixelfed and NodeBB side by side](https://fedidb.com/software/compare?software=anahita,mastodon,pixelfed,nodebb) on FediDB.
 
-Mastodon and Pixelfed are also excellent projects, sustained by dedicated volunteers and community members. If you use either one, consider supporting the people behind it with a donation, your time, or your development skills.`,
+Mastodon, Pixelfed and NodeBB are also excellent projects, sustained by dedicated volunteers and community members. If you use any of them, consider supporting the people behind it with a donation, your time, or your development skills.`,
   },
   {
     id: 'opt-in',
